@@ -1,0 +1,2646 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<title>Soyağacı — Baydoğan Ailesi</title>
+<meta name="description" content="Baydoğan Ailesi soyağacı — nesiller, aile bağları ve kişi profilleri.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2C%20%27Times%20New%20Roman%27%2C%20serif%22%20font-weight%3D%22800%22%20font-size%3D%2240%22%20fill%3D%22%232C3E55%22%3EBA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1F2430; --ink-soft:#6B7280; --paper:#F3F5F9; --paper-deep:#E7EBF2;
+    --wine:#2E5FE8; --wine-deep:#1E46C4; --navy:#2E5FE8; --forest:#1BA37A; --gold:#D9A441; --rose:#EF5DA8;
+    --card:#FFFFFF; --walnut:#B9C2D0;
+    --line:rgba(31,36,48,0.10); --shadow:0 20px 42px rgba(31,36,48,0.14); --shadow-soft:0 8px 20px rgba(31,36,48,0.08);
+    --radius-lg:20px; --radius-md:16px; --radius-sm:10px;
+    --ff-display:'Fraunces', serif; --ff-body:'Manrope', sans-serif;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ height:100%; }
+  body{
+    margin:0; font-family:var(--ff-body); color:var(--ink);
+    background:
+      radial-gradient(ellipse 900px 500px at 15% 0%, rgba(46,95,232,0.05), transparent 60%),
+      radial-gradient(ellipse 800px 600px at 90% 100%, rgba(239,93,168,0.05), transparent 60%),
+      var(--paper);
+    -webkit-font-smoothing:antialiased; overflow:hidden;
+  }
+  a{ color:inherit; }
+  h1,h2,h3{ font-family:var(--ff-display); font-weight:600; margin:0; color:var(--ink); }
+  button{ font-family:var(--ff-body); }
+  ::selection{ background:var(--gold); color:var(--ink); }
+
+  /* ---------- TOP BAR ---------- */
+  .topbar{
+    position:fixed; top:0; left:0; right:0; z-index:600;
+    display:flex; align-items:center; gap:14px; flex-wrap:wrap;
+    padding:14px 20px 12px; background:var(--paper);
+    border-bottom:2.5px solid var(--ink); box-shadow:0 1px 0 0 var(--paper-deep);
+  }
+  .brand{ display:flex; align-items:center; gap:10px; text-decoration:none; flex-shrink:0; }
+  .brand svg{ width:32px; height:32px; }
+  .brand-word{ font-family:var(--ff-display); font-weight:600; font-size:17px; white-space:nowrap; }
+  .brand-sub{ font-size:11px; color:var(--wine); font-weight:700; letter-spacing:.1em; }
+  .back-home{
+    display:flex; align-items:center; gap:6px; text-decoration:none; color:var(--ink-soft); font-weight:700; font-size:13px;
+    padding:8px 12px; border-radius:var(--radius-sm); border:1.5px solid var(--line); flex-shrink:0;
+  }
+  .back-home:hover{ border-color:var(--ink); color:var(--ink); }
+  .back-home svg{ width:15px; height:15px; }
+
+  .search-wrap{ position:relative; flex:1; min-width:160px; max-width:320px; }
+  .search-wrap input{
+    width:100%; padding:9px 14px 9px 36px; border-radius:var(--radius-sm); border:1.5px solid var(--line);
+    background:var(--card); font-size:13.5px; font-family:var(--ff-body); color:var(--ink);
+  }
+  .search-wrap input:focus{ outline:none; border-color:var(--wine); }
+  .search-wrap svg{ position:absolute; left:12px; top:50%; transform:translateY(-50%); width:16px; height:16px; color:var(--ink-soft); pointer-events:none; }
+  .search-results{
+    position:absolute; top:calc(100% + 6px); left:0; right:0; background:var(--card); border-radius:var(--radius-sm);
+    box-shadow:var(--shadow); border:1px solid var(--line); max-height:260px; overflow-y:auto; display:none; z-index:50;
+  }
+  .search-results.open{ display:block; }
+  .search-result-item{
+    display:flex; align-items:center; gap:10px; padding:9px 12px; cursor:pointer; font-size:13.5px; font-weight:700;
+  }
+  .search-result-item:hover{ background:var(--paper); }
+  .search-result-item .mini-avatar{ width:26px; height:26px; border-radius:50%; flex-shrink:0; }
+
+  .toolbar-actions{ display:flex; align-items:center; gap:8px; margin-inline-start:auto; flex-wrap:wrap; }
+  .tbtn{
+    display:flex; align-items:center; gap:6px; padding:9px 14px; border-radius:var(--radius-sm); border:1.5px solid var(--ink);
+    background:var(--card); color:var(--ink); font-weight:700; font-size:12.5px; cursor:pointer; transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+    white-space:nowrap;
+  }
+  .tbtn:hover{ transform:translateY(-2px); box-shadow:var(--shadow-soft); background:var(--paper-deep); }
+  .tbtn svg{ width:15px; height:15px; }
+  .tbtn.primary{ background:var(--wine); color:#fff; border-color:var(--wine); }
+  .tbtn.primary:hover{ background:var(--wine-deep); border-color:var(--wine-deep); }
+  .tbtn.icon-only{ padding:9px; }
+
+  /* ---------- ADMİN GİRİŞİ (YENİ — bulut senkronizasyonuyla birlikte eklendi) ---------- */
+  .admin-toggle{ margin-inline-start:4px; }
+  .admin-toggle.is-admin{ background:var(--forest); color:#fff; border-color:var(--forest); }
+  /* Sadece görüntüleme yapan (giriş yapmamış) ziyaretçilerden ekleme/düzenleme/geri-yükleme
+     kontrolleri gizlenir — veri artık ortak bulutta tutulduğu için bu koruma gerekli. /
+     Add/edit/restore controls are hidden from view-only (not logged in) visitors — necessary now
+     that the data lives in a shared cloud store. */
+  .admin-only-el{ display:none !important; }
+  body.is-admin .admin-only-el{ display:flex !important; }
+  body.is-admin .admin-only-el.inline-el{ display:inline-flex !important; }
+  .auth-scrim{
+    position:fixed; inset:0; z-index:5000; background:rgba(20,16,20,0.55);
+    display:flex; align-items:center; justify-content:center; padding:20px;
+    opacity:0; pointer-events:none; transition:opacity .25s ease;
+  }
+  .auth-scrim.open{ opacity:1; pointer-events:auto; }
+  .auth-box{
+    background:var(--card); border-radius:var(--radius-lg); padding:28px; width:100%; max-width:360px;
+    box-shadow:var(--shadow); transform:translateY(12px); transition:transform .25s ease;
+  }
+  .auth-scrim.open .auth-box{ transform:translateY(0); }
+  .auth-box h3{ font-size:21px; margin-bottom:6px; }
+  .auth-box p{ font-size:13px; color:var(--ink-soft); margin:0 0 20px; line-height:1.55; }
+  .auth-box input{
+    width:100%; padding:12px 14px; border-radius:var(--radius-sm); border:1.5px solid var(--line);
+    font-family:var(--ff-body); font-size:14px; margin-bottom:10px; background:var(--paper);
+  }
+  .auth-box input:focus{ outline:none; border-color:var(--wine); }
+  .auth-remember{ display:flex; align-items:center; gap:7px; font-size:12.5px; color:var(--ink-soft); margin:-2px 0 10px; cursor:pointer; user-select:none; }
+  .auth-remember input{ width:auto; margin:0; }
+  .auth-forgot{ display:block; width:100%; min-height:40px; text-align:center; background:transparent; border:1px solid var(--gold); border-radius:999px; margin:0 0 6px; font-family:var(--ff-body); font-weight:700; font-size:13.5px; color:var(--gold-deep); cursor:pointer; }
+  .auth-forgot:hover{ background:var(--ivory); }
+  .auth-pass{ position:relative; }
+  .auth-box .auth-pass input{ padding-right:50px; }
+  .auth-pass input::-ms-reveal{ display:none; }
+  .auth-eye{ position:absolute; right:4px; top:0; bottom:10px; width:42px; display:flex; align-items:center; justify-content:center; background:none; border:none; padding:0; color:var(--ink-soft); cursor:pointer; }
+  .auth-eye svg{ width:21px; height:21px; }
+  .auth-eye .eye-off{ display:none; }
+  .auth-eye[aria-pressed="true"] .eye-off{ display:inline; }
+  .auth-error{ font-size:12.5px; color:#B3261E; margin:-4px 0 12px; display:none; }
+  .auth-error.show{ display:block; }
+  .auth-info{ font-size:12.5px; color:var(--forest); margin:-4px 0 12px; display:none; line-height:1.5; }
+  .auth-info.show{ display:block; }
+  .auth-actions{ display:flex; gap:10px; margin-top:6px; }
+  .auth-actions button{ flex:1; padding:12px; border-radius:999px; border:none; font-weight:700; font-size:13.5px; cursor:pointer; font-family:var(--ff-body); }
+  .auth-cancel{ background:transparent; border:1.5px solid var(--line) !important; }
+  .auth-submit{ background:var(--wine); color:#fff; }
+  .auth-submit:hover{ background:var(--wine-deep); }
+  .auth-submit:disabled{ opacity:.6; cursor:default; }
+  #jsonImportInput{ display:none; }
+
+  /* ---------- ZOOM CONTROLS ---------- */
+  .zoom-controls{
+    position:fixed; bottom:22px; inset-inline-end:22px; z-index:400; display:flex; flex-direction:column; gap:8px;
+    background:var(--card); border-radius:16px; padding:8px; box-shadow:var(--shadow); border:1px solid var(--line);
+  }
+  .zoom-btn{
+    width:38px; height:38px; border-radius:10px; border:none; background:var(--paper); color:var(--ink);
+    display:flex; align-items:center; justify-content:center; cursor:pointer; font-size:18px; font-weight:800;
+    transition:background .2s ease;
+  }
+  .zoom-btn:hover{ background:var(--paper-deep); }
+  .zoom-btn svg{ width:17px; height:17px; }
+  .zoom-pct{ text-align:center; font-size:10.5px; font-weight:800; color:var(--ink-soft); }
+
+  .gen-legend{
+    position:fixed; bottom:22px; left:22px; z-index:400; background:var(--card); border-radius:14px; padding:10px 14px;
+    box-shadow:var(--shadow-soft); border:1px solid var(--line); font-size:11.5px; color:var(--ink-soft); font-weight:700;
+    display:flex; align-items:center; gap:8px;
+  }
+  .gen-legend svg{ width:14px; height:14px; color:var(--wine); }
+
+  .side-legend{
+    position:fixed; top:78px; left:22px; z-index:400; background:var(--card); border-radius:14px; padding:10px 14px;
+    box-shadow:var(--shadow-soft); border:1px solid var(--line); display:flex; flex-direction:column; gap:6px;
+  }
+  .side-legend-item{ display:flex; align-items:center; gap:8px; font-size:11.5px; color:var(--ink-soft); font-weight:700; }
+  .side-legend-item i{ width:11px; height:11px; border-radius:50%; display:inline-block; flex-shrink:0; }
+  @media (max-width:760px){ .side-legend{ top:auto; bottom:80px; left:22px; } }
+
+  /* ---------- VIEWPORT / CANVAS ---------- */
+  .viewport{
+    position:absolute; inset:0; top:0; overflow:hidden; cursor:grab;
+    background:
+      radial-gradient(560px circle at 85% 12%, rgba(201,150,44,0.10), transparent 60%),
+      radial-gradient(500px circle at 8% 85%, rgba(124,45,63,0.07), transparent 60%);
+  }
+  .viewport.grabbing{ cursor:grabbing; }
+  .tree-canvas{
+    position:absolute; top:0; left:0; transform-origin:0 0; will-change:transform;
+  }
+  .tree-canvas svg.connectors{ position:absolute; top:0; left:0; overflow:visible; pointer-events:none; }
+
+  .gen-row-label{
+    position:absolute; font-family:var(--ff-display); font-size:13px; font-weight:600; color:var(--wine);
+    background:var(--card); padding:4px 12px; border-radius:0 var(--radius-sm) var(--radius-sm) 0; border:1px solid var(--line); border-inline-start:3px solid var(--wine);
+    white-space:nowrap; pointer-events:none;
+  }
+
+  /* ---------- PERSON CARD ---------- */
+  .person-card{
+    position:absolute; width:180px; height:256px; border-radius:var(--radius-md); background:var(--card); border:1px solid var(--line);
+    box-shadow:var(--shadow-soft); padding:18px 12px 14px; text-align:center; cursor:pointer;
+    display:flex; flex-direction:column; align-items:center;
+    transition:transform .22s cubic-bezier(.16,1,.3,1), box-shadow .22s ease, border-color .18s ease, opacity .3s ease;
+    user-select:none; opacity:1; transform:scale(1) translateY(0);
+  }
+  .person-card.card-enter{ opacity:0; transform:scale(.9) translateY(10px); }
+  .person-card:hover{ transform:translateY(-5px); box-shadow:var(--shadow); border-color:var(--accent, var(--wine)); z-index:5; }
+  .person-card.highlight{ animation:cardPulse 1.4s ease 2; border-color:var(--wine); }
+  @keyframes cardPulse{ 0%,100%{ box-shadow:var(--shadow-soft); } 50%{ box-shadow:0 0 0 7px rgba(46,95,232,0.16), var(--shadow); } }
+  /* ═══ YENİ ═══ İnce üst renk şeridi — nesil/taraf rengini taşır. /
+     ═══ NEW ═══ Slim top accent bar carrying the lineage-side color. */
+  .person-card::before{
+    content:''; position:absolute; top:0; left:0; right:0; height:4px; border-radius:var(--radius-md) var(--radius-md) 0 0;
+    background:var(--accent, var(--wine));
+  }
+  .person-card.is-root{
+    width:190px; box-shadow:0 12px 32px rgba(217,164,65,0.28), var(--shadow); border:1.5px solid var(--gold);
+    z-index:6;
+  }
+  .person-card.is-root::before{ height:5px; }
+  .pc-avatar{
+    width:60px; height:60px; border-radius:50%; margin:2px auto 8px; overflow:hidden; position:relative; flex-shrink:0;
+    background:var(--gender-tint, var(--accent-tint, #E7EBF2)); display:flex; align-items:center; justify-content:center;
+    border:3px solid var(--card); box-shadow:0 0 0 2px var(--gender-color, var(--accent, var(--wine))), var(--shadow-soft);
+  }
+  .pc-avatar img{ width:100%; height:100%; object-fit:cover; }
+  .pc-avatar .pc-initial{ font-family:var(--ff-display); font-weight:600; font-size:21px; color:var(--gender-color, var(--accent, var(--wine))); }
+  .pc-kin{ font-size:9.5px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; line-height:1.3; color:var(--accent, var(--wine)); margin-bottom:3px; }
+  .pc-name{ font-family:var(--ff-display); font-size:15px; font-weight:600; line-height:1.2; color:var(--ink); }
+  .pc-dates{ font-size:11.5px; color:#5F574F; font-weight:600; letter-spacing:.01em; margin-top:4px; font-variant-numeric:tabular-nums; }
+  .pc-place{ font-size:10.5px; color:var(--ink-soft); font-weight:500; margin-top:2px; }
+  .pc-facts{ width:100%; margin-top:8px; padding-top:7px; border-top:1px solid var(--line); display:flex; flex-direction:column; gap:3px; }
+  .pc-fact{ display:flex; justify-content:space-between; align-items:baseline; gap:6px; font-size:10.5px; line-height:1.35; }
+  .pc-fact span{ color:var(--ink-soft); font-weight:600; white-space:nowrap; }
+  .pc-fact b{ color:var(--ink); font-weight:700; text-align:right; font-variant-numeric:tabular-nums; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  /* ═══ YENİ ═══ Vefat edenler artık soluk gösterilmiyor; kartın altında belirgin bir etiket var. /
+     ═══ NEW ═══ Deceased people are no longer faded; a clear tag sits at the bottom of the card. */
+  .pc-deceased .pc-avatar{ box-shadow:0 0 0 2px #B3A796, var(--shadow-soft); }
+  .pc-deceased-tag{
+    margin-top:auto; padding:3px 10px; border-radius:999px; background:#EAE2D5; color:#5A5047;
+    font-size:10px; font-weight:700; letter-spacing:.02em; white-space:nowrap;
+  }
+  /* ═══ YENİ ═══ Belgede yalnızca anne/baba adı olarak geçen kişiler — kesikli çerçeve. /
+     ═══ NEW ═══ People who only appear as a parent's name in the document — dashed frame. */
+  .person-card.pc-nameonly{ background:rgba(255,255,255,0.55); border:1.5px dashed #BDB2A2; box-shadow:none; }
+  .person-card.pc-nameonly::before{ display:none; }
+  .person-card.pc-nameonly .pc-name{ font-weight:500; color:#4A433C; }
+  .person-card.pc-nameonly .pc-avatar{ background:#F1EBE1; box-shadow:0 0 0 2px #C4B6A2; }
+  .person-card.pc-nameonly .pc-avatar .pc-initial{ color:#8C8276; }
+  .person-card.pc-former{ border-style:dashed; }
+  /* ═══ YENİ ═══ Yönetici, avatara tıklayarak doğrudan fotoğraf ekleyebilir. /
+     ═══ NEW ═══ Admin can add a photo straight from the avatar. */
+  .pc-photo-badge{
+    position:absolute; right:-4px; bottom:-4px; width:22px; height:22px; border-radius:50%; background:var(--card);
+    border:1px solid var(--line); display:none; align-items:center; justify-content:center; color:var(--ink-soft); box-shadow:var(--shadow-soft);
+  }
+  .pc-photo-badge svg{ width:12px; height:12px; }
+  body.is-admin .pc-photo-badge{ display:flex; }
+  .pc-avatar-wrap{ position:relative; width:60px; height:60px; margin:2px auto 8px; flex-shrink:0; }
+  .pc-avatar-wrap .pc-avatar{ margin:0; }
+  body.is-admin .pc-avatar-wrap{ cursor:copy; }
+  .former-line{ stroke-dasharray:6 5; }
+
+  /* ═══ YENİ ═══ Kartın üstünde/altında beliren, ebeveyn/çocuk dallarını açıp kapatan yuvarlak
+     düğmeler — sadece ilgili veri varsa görünür. Tıklama kartın kendisini AÇMAZ (profil için ayrı). /
+     ═══ NEW ═══ Round toggle buttons above/below the card that expand or collapse the parent/child
+     branches — only shown when that data actually exists. Clicking does NOT open the profile
+     (that's a separate click on the card body). */
+  .pc-toggle{
+    position:absolute; left:50%; transform:translateX(-50%); width:26px; height:26px; border-radius:50%;
+    background:var(--card); border:1.5px solid var(--line); color:var(--ink-soft); display:flex; align-items:center;
+    justify-content:center; cursor:pointer; box-shadow:var(--shadow-soft); z-index:7; transition:background .18s ease, transform .18s ease, color .18s ease;
+  }
+  .pc-toggle:hover{ background:var(--accent, var(--wine)); color:#fff; transform:translateX(-50%) scale(1.12); }
+  .pc-toggle.pc-toggle-up{ top:-13px; }
+  .pc-toggle.pc-toggle-down{ bottom:-13px; }
+  .pc-toggle.open{ background:var(--accent, var(--wine)); color:#fff; }
+  .pc-toggle svg{ width:13px; height:13px; }
+
+  .spouse-heart{
+    position:absolute; width:20px; height:20px; border-radius:50%; background:var(--card); border:1.5px solid var(--line);
+    display:flex; align-items:center; justify-content:center; color:var(--wine); box-shadow:var(--shadow-soft); z-index:4;
+  }
+  .spouse-heart svg{ width:11px; height:11px; }
+
+  /* ---------- PROFILE / EDIT PANEL ---------- */
+  .overlay-scrim{
+    position:fixed; inset:0; background:rgba(35,34,43,0.4); z-index:900; opacity:0; pointer-events:none; transition:opacity .25s ease;
+  }
+  .overlay-scrim.open{ opacity:1; pointer-events:auto; }
+  .side-panel{
+    position:fixed; top:0; right:0; height:100%; width:420px; max-width:92vw; background:var(--paper);
+    box-shadow:-14px 0 40px rgba(35,34,43,0.18); z-index:901; transform:translateX(100%); transition:transform .3s cubic-bezier(.16,1,.3,1);
+    overflow-y:auto; padding-bottom:40px;
+  }
+  .side-panel.open{ transform:translateX(0); }
+  .sp-header{
+    display:flex; align-items:center; justify-content:space-between; padding:18px 22px; border-bottom:1px solid var(--line);
+    position:sticky; top:0; background:var(--paper); z-index:2;
+  }
+  .sp-header h2{ font-size:19px; }
+  .sp-close{ width:34px; height:34px; border-radius:50%; border:none; background:var(--card); box-shadow:var(--shadow-soft); cursor:pointer; display:flex; align-items:center; justify-content:center; }
+  .sp-close svg{ width:16px; height:16px; }
+  .sp-body{ padding:22px; }
+
+  /* profile view */
+  .profile-avatar-row{ display:flex; align-items:center; gap:16px; margin-bottom:18px; }
+  .profile-avatar{ width:88px; height:88px; border-radius:50%; overflow:hidden; background:var(--gender-tint, var(--accent-tint,#EFE6D4)); display:flex; align-items:center; justify-content:center; border:3px solid #fff; box-shadow:0 0 0 2px var(--gender-color, var(--accent, var(--wine))); flex-shrink:0; }
+  .profile-avatar img{ width:100%; height:100%; object-fit:cover; }
+  .profile-avatar .pc-initial{ font-family:var(--ff-display); font-size:30px; font-weight:600; color:var(--gender-color, var(--accent, var(--wine))); }
+  .profile-name{ font-size:22px; font-weight:700; }
+  .profile-role{ font-size:12.5px; font-weight:800; color:var(--accent, var(--wine)); text-transform:uppercase; letter-spacing:.06em; margin-top:4px; }
+  .profile-field{ margin-bottom:16px; }
+  .profile-field .lbl{ font-size:10.5px; font-weight:800; color:var(--ink-soft); text-transform:uppercase; letter-spacing:.06em; margin-bottom:5px; }
+  .profile-field .val{ font-size:14.5px; color:var(--ink); line-height:1.6; }
+  .profile-field .val.empty{ color:var(--ink-soft); font-style:italic; }
+  .profile-links{ display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+  .profile-link-chip{
+    display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border-radius:var(--radius-sm); background:var(--card);
+    border:1px solid var(--line); font-size:12.5px; font-weight:700; cursor:pointer;
+  }
+  .profile-link-chip:hover{ border-color:var(--ink); }
+  .profile-side-tag{
+    display:inline-block; margin-top:6px; padding:3px 10px; border-radius:999px; font-size:10.5px; font-weight:800;
+    text-transform:uppercase; letter-spacing:.04em; color:#fff; background:var(--accent);
+  }
+  .lineage-list{ display:flex; flex-direction:column; gap:4px; margin-top:6px; max-height:220px; overflow-y:auto; }
+  .lineage-item{
+    font-size:12.5px; font-weight:600; color:var(--ink); cursor:pointer; padding:5px 8px; border-radius:7px; transition:background .15s ease;
+  }
+  .lineage-item:hover{ background:var(--paper-deep); }
+  .lineage-item em{ color:var(--ink-soft); font-style:normal; font-weight:500; }
+  .profile-actions{ display:flex; gap:10px; margin-top:26px; }
+  .profile-actions .btn2{ flex:1; padding:11px; border-radius:10px; border:none; font-weight:800; font-size:13px; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:6px; }
+  .btn2-edit{ background:var(--navy); color:#fff; }
+  .btn2-sib{ background:linear-gradient(135deg,#E9D9B8,#B9862F); color:#1B2433; box-shadow:0 6px 16px rgba(185,134,47,.28); }
+  .profile-actions + .profile-actions{ margin-top:10px; }
+  .pc-addsib{ position:absolute; top:8px; left:8px; z-index:3; width:30px; height:30px; border-radius:50%; border:1px solid rgba(185,134,47,.55); background:#fff; color:#8E6B38;
+    display:none; align-items:center; justify-content:center; cursor:pointer; padding:0; opacity:0; transform:scale(.85); transition:opacity .2s, transform .2s, background .2s; box-shadow:0 4px 10px rgba(0,0,0,.12); }
+  .pc-addsib svg{ width:16px; height:16px; }
+  body.is-admin .pc-addsib{ display:flex; }
+  .person-card:hover .pc-addsib, .pc-addsib:focus-visible{ opacity:1; transform:none; }
+  .pc-addsib:hover{ background:#B9862F; color:#fff; }
+  @media (hover:none){ body.is-admin .pc-addsib{ opacity:.9; transform:none; } }
+  .btn2-delete{ background:var(--card); color:var(--wine); border:1.5px solid var(--wine) !important; }
+
+  /* edit form */
+  .field{ margin-bottom:14px; }
+  .field label{ display:block; font-size:11px; font-weight:800; color:var(--ink-soft); margin-bottom:5px; text-transform:uppercase; letter-spacing:.04em; }
+  .field input[type=text], .field input[type=date], .field select, .field textarea{
+    width:100%; padding:10px 12px; border-radius:9px; border:1.5px solid var(--line); background:var(--card); font-size:14px;
+    font-family:var(--ff-body); color:var(--ink);
+  }
+  .field textarea{ resize:vertical; min-height:70px; }
+  .field-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+
+  /* ---------- Person picker (isim yazarak filtreli arama) ---------- */
+  .pp-wrap{ position:relative; }
+  .pp-input-row{ display:flex; align-items:center; gap:6px; }
+  .pp-input-row input[type=text]{ flex:1; }
+  .pp-clear{
+    flex-shrink:0; width:36px; height:36px; border-radius:9px; border:1.5px solid var(--line); background:var(--card);
+    color:var(--ink-soft); font-size:15px; cursor:pointer; display:none; align-items:center; justify-content:center;
+  }
+  .pp-clear.show{ display:flex; }
+  .pp-selected-tag{
+    display:none; align-items:center; gap:8px; padding:8px 10px; background:var(--paper-deep); border-radius:9px;
+    font-size:13.5px; font-weight:700; margin-top:6px;
+  }
+  .pp-selected-tag.show{ display:flex; }
+  .pp-dropdown{
+    position:absolute; top:calc(100% + 4px); left:0; right:0; background:var(--card); border:1.5px solid var(--line);
+    border-radius:10px; box-shadow:var(--shadow); max-height:220px; overflow-y:auto; z-index:30; display:none;
+  }
+  .pp-dropdown.open{ display:block; }
+  .pp-item{ padding:9px 12px; font-size:13.5px; font-weight:600; cursor:pointer; display:flex; align-items:center; gap:9px; }
+  .pp-item:hover{ background:var(--paper); }
+  .pp-item .pp-avatar{ width:22px; height:22px; border-radius:50%; flex-shrink:0; background:var(--wine); color:#fff; font-size:10px; font-weight:800; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .pp-item .pp-avatar img{ width:100%; height:100%; object-fit:cover; }
+  .sib-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(92px, 1fr)); gap:10px; margin-top:8px; }
+  .sib-tile{ display:flex; flex-direction:column; align-items:center; gap:4px; padding:10px 6px; border-radius:12px; background:#fff; border:1px solid rgba(27,36,51,.10); cursor:pointer; text-align:center; transition:transform .2s, box-shadow .2s, border-color .2s; }
+  .sib-tile:hover{ transform:translateY(-3px); box-shadow:0 10px 22px rgba(27,36,51,.12); border-color:#B9862F; }
+  .sib-tile b{ font-size:12px; line-height:1.25; color:#1B2433; }
+  .sib-tile small{ font-size:11px; color:#7A8090; }
+  .sib-av{ position:relative; width:58px; height:58px; border-radius:50%; overflow:visible; display:grid; place-items:center; background:#F1EBE1; box-shadow:0 0 0 2px #E9D9B8; }
+  .sib-av img{ width:100%; height:100%; border-radius:50%; object-fit:cover; }
+  .sib-av span{ font-family:'Cormorant Garamond', serif; font-size:24px; font-weight:700; color:#8E6B38; }
+  .sib-cam{ position:absolute; right:-4px; bottom:-4px; width:24px; height:24px; border-radius:50%; border:1px solid #E9D9B8; background:#fff; font-size:12px; cursor:pointer; padding:0; display:grid; place-items:center; box-shadow:0 2px 6px rgba(0,0,0,.15); }
+  .sib-add{ border-style:dashed; background:#FBF6EC; }
+  .sib-add .sib-av{ background:#fff; }
+  .pp-new{ cursor:pointer; color:var(--navy, #1B2433); background:#FBF4E4; }
+  .pp-new:hover{ background:#F3E3BE; }
+  .pp-empty{ padding:12px; font-size:12.5px; color:var(--ink-soft); text-align:center; }
+  .photo-upload-field{
+    display:flex; align-items:center; gap:14px; padding:12px; border:1.5px dashed var(--line); border-radius:12px; cursor:pointer; background:var(--card);
+  }
+  .photo-upload-field .pu-preview{ width:56px; height:56px; border-radius:50%; overflow:hidden; background:var(--paper); flex-shrink:0; display:flex; align-items:center; justify-content:center; }
+  .photo-upload-field .pu-preview img{ width:100%; height:100%; object-fit:cover; }
+  .photo-upload-field span{ font-size:12.5px; font-weight:700; color:var(--ink-soft); }
+  .gender-toggle{ display:flex; gap:8px; }
+  .gender-toggle button{
+    flex:1; padding:9px; border-radius:9px; border:1.5px solid var(--line); background:var(--card); font-weight:700; font-size:13px; cursor:pointer;
+  }
+  .gender-toggle button.active{ background:var(--wine); color:#fff; border-color:var(--wine); }
+  .save-row{ display:flex; gap:10px; margin-top:20px; }
+  .save-row button{ flex:1; padding:13px; border-radius:10px; border:none; font-weight:800; font-size:14px; cursor:pointer; }
+  .save-btn{ background:var(--wine); color:#fff; }
+  .save-btn:hover{ background:var(--wine-deep); }
+  .cancel-btn{ background:var(--card); border:1.5px solid var(--line) !important; }
+
+  .empty-state{
+    position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); text-align:center; width:320px;
+  }
+  .empty-state svg{ width:52px; height:52px; color:var(--wine); opacity:.7; margin-bottom:14px; }
+  .empty-state h3{ font-size:20px; margin-bottom:8px; }
+  .empty-state p{ font-size:14px; color:var(--ink-soft); line-height:1.6; margin-bottom:18px; }
+
+  .toast{
+    position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(120%); background:var(--ink); color:#fff;
+    padding:12px 22px; border-radius:var(--radius-sm); font-size:13.5px; font-weight:700; z-index:1000; box-shadow:var(--shadow);
+    transition:transform .3s cubic-bezier(.16,1,.3,1); pointer-events:none;
+  }
+  .toast.show{ transform:translateX(-50%) translateY(0); }
+
+  @media (max-width:760px){
+    .topbar{ padding:10px 14px; gap:8px; }
+    .brand-word{ display:none; }
+    .search-wrap{ order:3; max-width:none; flex:1 1 100%; }
+    .toolbar-actions{ margin-inline-start:0; }
+    .tbtn span.lbl-text{ display:none; }
+    .side-panel{ width:100%; max-width:100%; }
+  }
+
+  /* ── Soyağacı erişim kilidi ── */
+  .tree-gate{ position:fixed; inset:0; z-index:900; display:flex; align-items:center; justify-content:center; padding:20px;
+    background:radial-gradient(1200px 600px at 20% 10%, rgba(185,134,47,.18), transparent 60%), radial-gradient(900px 500px at 90% 90%, rgba(161,87,80,.16), transparent 60%), #0E1A2B; }
+  .tree-gate[data-state="open"]{ display:none; }
+  .tg-box{ width:100%; max-width:440px; text-align:center; color:#F7F3EC; background:rgba(255,255,255,.05); border:1px solid rgba(217,194,154,.28);
+    border-radius:24px; padding:36px 28px; backdrop-filter:blur(10px); box-shadow:0 30px 80px rgba(0,0,0,.35); animation:tgIn .6s cubic-bezier(.16,1,.3,1); }
+  .tg-ic{ width:74px; height:74px; margin:0 auto 18px; border-radius:50%; display:grid; place-items:center; color:#E9D9B8;
+    background:linear-gradient(135deg, rgba(185,146,90,.35), rgba(185,146,90,.08)); border:1px solid rgba(217,194,154,.45); animation:tgPulse 2.6s ease-in-out infinite; }
+  .tg-ic svg{ width:34px; height:34px; }
+  .tg-box h2{ font-family:'Cormorant Garamond', serif; font-size:30px; margin:0 0 8px; color:#fff; }
+  .tg-box p{ margin:0; color:#C9CFD9; }
+  .tg-denied, .tree-gate[data-state="denied"] .tg-checking{ display:none; }
+  .tree-gate[data-state="denied"] .tg-denied{ display:block; }
+  .tg-spin{ width:30px; height:30px; margin:0 auto 12px; border-radius:50%; border:3px solid rgba(233,217,184,.25); border-top-color:#D9C29A; animation:tgSpin 1s linear infinite; }
+  .tg-actions{ display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:22px; }
+  .tg-btn{ font:inherit; font-weight:700; font-size:14px; padding:12px 20px; border-radius:999px; cursor:pointer; text-decoration:none; border:1px solid rgba(217,194,154,.5); transition:transform .2s, box-shadow .2s; }
+  .tg-btn:hover{ transform:translateY(-2px); }
+  .tg-btn.ghost{ color:#F7F3EC; background:transparent; }
+  .tg-btn.gold{ color:#0E1A2B; background:linear-gradient(135deg,#E9D9B8,#B8925A); border-color:transparent; box-shadow:0 10px 26px rgba(184,146,90,.35); }
+  body.tree-locked{ overflow:hidden; }
+  body.tree-locked .auth-scrim{ z-index:1000; }
+  @keyframes tgIn{ from{ opacity:0; transform:translateY(18px) scale(.98); } to{ opacity:1; transform:none; } }
+  @keyframes tgPulse{ 0%,100%{ box-shadow:0 0 0 0 rgba(217,194,154,.35); } 50%{ box-shadow:0 0 0 14px rgba(217,194,154,0); } }
+  @keyframes tgSpin{ to{ transform:rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="brand">
+    <img src="data:image/png;base64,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" alt="Baydoğan Ailesi" draggable="false" style="width:32px;height:32px;object-fit:contain;">
+    <div><div class="brand-word">Baydoğan Ailesi</div><div class="brand-sub">Soyağacı</div></div>
+  </a>
+  <a href="index.html" class="back-home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    Siteye Dön
+  </a>
+  <div class="search-wrap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="text" id="searchInput" placeholder="Aile bireyi ara...">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <div class="toolbar-actions">
+    <!-- ═══ YENİ ═══ Tüm kuşakları tek tıkla açıp kapatma -->
+    <button class="tbtn" onclick="expandAllBranches()" title="Tüm kuşakları aç">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="7 8 12 3 17 8"/><polyline points="7 16 12 21 17 16"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+      <span class="lbl-text">Tümünü Aç</span>
+    </button>
+    <button class="tbtn" onclick="collapseAllBranches()" title="Başlangıç görünümüne dön">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="7 3 12 8 17 3"/><polyline points="7 21 12 16 17 21"/><line x1="4" y1="12" x2="20" y2="12"/></svg>
+      <span class="lbl-text">Tümünü Kapat</span>
+    </button>
+    <button class="tbtn primary admin-only-el" onclick="openAddPersonForm()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      <span class="lbl-text">Kişi Ekle</span>
+    </button>
+    <button class="tbtn" onclick="exportJSON()" title="JSON olarak yedekle">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      <span class="lbl-text">Yedekle</span>
+    </button>
+    <button class="tbtn admin-only-el" onclick="document.getElementById('jsonImportInput').click()" title="JSON'dan geri yükle">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+      <span class="lbl-text">Geri Yükle</span>
+    </button>
+    <input type="file" id="jsonImportInput" accept="application/json">
+    <!-- ═══ YENİ ═══ Yönetici girişi — soyağacı verisi artık buluta (Firebase) kaydedildiği için,
+         sadece giriş yapan aile üyesi ekleme/düzenleme/silme yapabilir. Görüntüleme de yalnız aile yöneticisine açık. -->
+    <button class="tbtn admin-toggle" id="adminToggle" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      <span class="lbl-text" id="adminToggleLabel">Aile Girişi</span>
+    </button>
+  </div>
+</div>
+
+<div class="tree-gate" id="treeGate" data-state="checking">
+  <div class="tg-box">
+    <div class="tg-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.4"/></svg></div>
+    <div class="tg-checking"><div class="tg-spin"></div><p>Erişim kontrol ediliyor…</p></div>
+    <div class="tg-denied">
+      <h2>Bu bölüme giriş izniniz yoktur</h2>
+      <p>Soyağacı yalnız aile üyelerine açıktır.</p>
+      <div class="tg-actions">
+        <a href="index.html" class="tg-btn ghost">Ana sayfaya dön</a>
+        <button type="button" class="tg-btn gold" onclick="openAuthModal(null)">Aile girişi</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="auth-scrim" id="authScrim">
+  <div class="auth-box">
+    <h3>Aile Girişi</h3>
+    <p>Soyağacını görmek ve düzenlemek için aile hesabıyla giriş yapın.</p>
+    <input type="email" id="authEmail" placeholder="E-posta" autocomplete="username">
+    <div class="auth-pass">
+      <input type="password" id="authPass" placeholder="Şifre" autocomplete="current-password">
+      <button type="button" class="auth-eye" id="authEye" onclick="togglePass()" aria-label="Şifreyi göster" title="Şifreyi göster" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="eye-off" d="M4 4l16 16"/></svg></button>
+    </div>
+    <label class="auth-remember"><input type="checkbox" id="authRemember" checked> Beni Hatırla</label>
+    <div class="auth-error" id="authError"></div>
+    <div class="auth-info" id="authInfo"></div>
+    <button type="button" class="auth-forgot" id="authForgotBtn" onclick="sendPasswordReset()">Şifremi Unuttum</button>
+    <div class="auth-actions">
+      <button type="button" class="auth-cancel" onclick="closeAuthModal()">Vazgeç</button>
+      <button type="button" class="auth-submit" id="authSubmitBtn" onclick="submitLogin()">Giriş Yap</button>
+    </div>
+  </div>
+</div>
+
+<div class="viewport" id="viewport">
+  <div class="tree-canvas" id="treeCanvas">
+    <svg class="connectors" id="connectorsSvg"></svg>
+  </div>
+  <div class="empty-state" id="emptyState" style="display:none;">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22c4-4 8-8.5 8-13a8 8 0 1 0-16 0c0 4.5 4 9 8 13Z"/><circle cx="12" cy="9" r="3"/></svg>
+    <h3>Soyağacı boş</h3>
+    <p>İlk aile bireyini ekleyerek soyağacını oluşturmaya başla.</p>
+    <button class="tbtn primary admin-only-el" style="margin:0 auto;" onclick="openAddPersonForm()">➕ İlk Kişiyi Ekle</button>
+  </div>
+</div>
+
+<div class="zoom-controls">
+  <button class="zoom-btn" onclick="zoomBy(0.15)" title="Yakınlaştır">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><path d="m21 21-4.3-4.3"/></svg>
+  </button>
+  <div class="zoom-pct" id="zoomPct">100%</div>
+  <button class="zoom-btn" onclick="zoomBy(-0.15)" title="Uzaklaştır">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><line x1="8" y1="11" x2="14" y2="11"/><path d="m21 21-4.3-4.3"/></svg>
+  </button>
+  <button class="zoom-btn" onclick="resetView()" title="Ortala / Sıfırla">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12a9 9 0 1 0 9-9"/><path d="M3 4v5h5"/></svg>
+  </button>
+</div>
+
+<div class="gen-legend">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M12 10 6 4M12 10l6-6M6 20v-4M18 20v-4"/></svg>
+  Sürükleyerek gezin · Fare tekerleğiyle yakınlaştırın
+</div>
+
+<!-- ═══ YENİ ═══ Baba tarafı / anne tarafı / doğrudan soy renk açıklaması. -->
+<div class="side-legend" id="sideLegend">
+  <span class="side-legend-item"><i style="background:#33465C"></i>Baba Tarafı</span>
+  <span class="side-legend-item"><i style="background:#A15750"></i>Anne Tarafı</span>
+  <span class="side-legend-item"><i style="background:#B9862F"></i>Doğrudan Soy</span>
+  <span class="side-legend-item"><i style="background:#4E6B5A"></i>Eşin Ailesi</span>
+  <span class="side-legend-item"><i style="background:transparent; border:1.5px dashed #A99A86; border-radius:3px;"></i>Yalnızca adı biliniyor</span>
+</div>
+<input type="file" accept="image/*" id="quickPhotoInput" style="display:none;">
+
+<div class="overlay-scrim" id="overlayScrim" onclick="closeSidePanel()"></div>
+
+<!-- ═══ YENİ ═══ "Baba/Anne Ekle" tıklanınca önce bu ara adım açılır: kişi zaten eklenmişse listeden
+     seçip doğrudan bağlanır (yeni kayıt oluşturulmaz, mükerrer kişi/kopukluk önlenir); değilse
+     "Yeni Kişi Ekle" ile normal forma geçilir. -->
+<div class="side-panel" id="parentChoicePanel">
+  <div class="sp-header">
+    <h2 id="parentChoiceTitle">Ebeveyn Ekle</h2>
+    <button class="sp-close" onclick="closeSidePanel()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="sp-body">
+    <div class="field">
+      <label id="parentChoiceLabel">Bu kişi ağaçta zaten var mı?</label>
+      <div class="pp-wrap" id="parentChoice-picker" data-key="parentChoice">
+        <div class="pp-input-row">
+          <input type="text" id="parentChoice-search" placeholder="İsim yazarak arayın...">
+          <button type="button" class="pp-clear" id="parentChoice-clear" onclick="ppClear('parentChoice')">&times;</button>
+        </div>
+        <div class="pp-dropdown" id="parentChoice-dropdown"></div>
+      </div>
+    </div>
+    <div class="save-row">
+      <button class="save-btn" style="background:var(--forest);" onclick="linkExistingAsParent()">🔗 Seçileni Bağla</button>
+    </div>
+    <div style="text-align:center; font-size:12px; color:var(--ink-soft); font-weight:800; margin:18px 0; text-transform:uppercase; letter-spacing:.06em;">veya</div>
+    <div class="save-row">
+      <button class="cancel-btn" onclick="proceedToNewParentForm()">➕ Yeni Kişi Ekle</button>
+    </div>
+  </div>
+</div>
+
+<!-- Profile view panel -->
+<div class="side-panel" id="profilePanel">
+  <div class="sp-header">
+    <h2>Kişi Profili</h2>
+    <button class="sp-close" onclick="closeSidePanel()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="sp-body" id="profileBody"></div>
+</div>
+
+<!-- Add / edit form panel -->
+<div class="side-panel" id="editPanel">
+  <div class="sp-header">
+    <h2 id="editPanelTitle">Kişi Ekle</h2>
+    <button class="sp-close" onclick="closeSidePanel()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="sp-body">
+    <div class="field">
+      <label>Fotoğraf</label>
+      <label class="photo-upload-field" id="photoUploadField">
+        <div class="pu-preview" id="photoPreview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:24px;height:24px;color:var(--ink-soft);"><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/><path d="M12 3v13M12 3l-4 4M12 3l4 4"/></svg></div>
+        <span>Fotoğraf yüklemek için tıklayın</span>
+        <input type="file" accept="image/*" id="photoInput" style="display:none;">
+      </label>
+    </div>
+    <div class="field">
+      <label>Ad Soyad *</label>
+      <input type="text" id="f-name" placeholder="Örn. Ad Soyad">
+    </div>
+    <div class="field">
+      <label>Cinsiyet</label>
+      <div class="gender-toggle" id="genderToggle">
+        <button type="button" data-g="M" onclick="setGender('M')">Erkek</button>
+        <button type="button" data-g="F" onclick="setGender('F')">Kadın</button>
+        <button type="button" data-g="" onclick="setGender('')">Belirtilmedi</button>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Doğum Tarihi</label>
+        <input type="date" id="f-birth">
+      </div>
+      <div class="field">
+        <label>Ölüm Tarihi</label>
+        <input type="date" id="f-death">
+      </div>
+    </div>
+    <div class="field">
+      <label>Nesil (isteğe bağlı — boş bırakılırsa Baba/Anne bağlantısından otomatik hesaplanır)</label>
+      <select id="f-generation">
+        <option value="">— Otomatik —</option>
+        <option value="1">1. Nesil</option>
+        <option value="2">2. Nesil</option>
+        <option value="3">3. Nesil</option>
+        <option value="4">4. Nesil</option>
+        <option value="5">5. Nesil</option>
+        <option value="6">6. Nesil</option>
+        <option value="7">7. Nesil</option>
+        <option value="8">8. Nesil</option>
+      </select>
+    </div>
+    <div class="field">
+      <label id="f-father-label">Baba (bu kişinin babası)</label>
+      <div class="pp-wrap" id="f-father-picker" data-key="father">
+        <div class="pp-input-row">
+          <input type="text" id="f-father-search" placeholder="İsim yazarak arayın...">
+          <button type="button" class="pp-clear" id="f-father-clear" onclick="ppClear('father')">&times;</button>
+        </div>
+        <div class="pp-dropdown" id="f-father-dropdown"></div>
+      </div>
+    </div>
+    <div class="field">
+      <label id="f-mother-label">Anne (bu kişinin annesi)</label>
+      <div class="pp-wrap" id="f-mother-picker" data-key="mother">
+        <div class="pp-input-row">
+          <input type="text" id="f-mother-search" placeholder="İsim yazarak arayın...">
+          <button type="button" class="pp-clear" id="f-mother-clear" onclick="ppClear('mother')">&times;</button>
+        </div>
+        <div class="pp-dropdown" id="f-mother-dropdown"></div>
+      </div>
+    </div>
+    <div class="field">
+      <label id="f-spouse-label">Eş (bu kişinin eşi)</label>
+      <div class="pp-wrap" id="f-spouse-picker" data-key="spouse">
+        <div class="pp-input-row">
+          <input type="text" id="f-spouse-search" placeholder="İsim yazarak arayın...">
+          <button type="button" class="pp-clear" id="f-spouse-clear" onclick="ppClear('spouse')">&times;</button>
+        </div>
+        <div class="pp-dropdown" id="f-spouse-dropdown"></div>
+      </div>
+    </div>
+    <div class="field">
+      <label>Eski Eşler (varsa)</label>
+      <div id="f-former-spouse-chips" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px;"></div>
+      <div class="pp-wrap" id="f-formerSpouse-picker" data-key="formerSpouse">
+        <div class="pp-input-row">
+          <input type="text" id="f-formerSpouse-search" placeholder="Eski eş eklemek için isim yazın...">
+          <button type="button" class="pp-clear" id="f-formerSpouse-clear" onclick="ppClear('formerSpouse')">&times;</button>
+        </div>
+        <div class="pp-dropdown" id="f-formerSpouse-dropdown"></div>
+      </div>
+    </div>
+    <div class="field">
+      <label>Biyografi / Notlar</label>
+      <textarea id="f-bio" placeholder="Kısa bir tanıtım, anı ya da not yazın..."></textarea>
+    </div>
+    <div class="save-row">
+      <button class="cancel-btn" onclick="closeSidePanel()">Vazgeç</button>
+      <button class="save-btn" onclick="savePersonForm()">💾 Kaydet</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore-compat.js"></script>
+<script>
+(function(){
+  'use strict';
+
+  // ================= FIREBASE SETUP (YENİ — ana sayfayla aynı proje) =================
+  // ═══ YENİ (26.09.2026) ═══ KÖK NEDEN: bu sayfa şimdiye kadar hiç Firebase kullanmıyordu, tüm
+  // kişiler/fotoğraflar SADECE tarayıcının kendi localStorage'ında tutuluyordu. Başka bir
+  // cihaz/tarayıcıdan bakıldığında (ya da tarayıcı verileri temizlenince) her şey "yokmuş" gibi
+  // görünüyordu — ağaçtaki "baba tarafı anne tarafı yok" şikayetinin kök nedeni buydu.
+  // Artık ana sayfadaki fotoğraf sistemiyle AYNI Firebase projesine (baydogan-ailesi) bağlanıyor;
+  // aynı yönetici hesabıyla giriş yapılabiliyor (oturum ana sayfayla ortak). /
+  // ═══ NEW (Sep 26, 2026) ═══ ROOT CAUSE: this page never used Firebase at all — every person and
+  // photo was kept ONLY in that browser's own localStorage. Viewed from a different device/browser
+  // (or after clearing browser data), everything appeared "missing" — this was the root cause of
+  // the "no paternal/maternal side" complaint. It now connects to the SAME Firebase project
+  // (baydogan-ailesi) as the main page's photo system, with the same admin account (session is
+  // shared with the main page).
+  var firebaseConfig = {
+    apiKey: "AIzaSyBcic9FE_KXJ-odFLSZWN3scQklzgBPheE",
+    authDomain: "baydogan-ailesi.firebaseapp.com",
+    projectId: "baydogan-ailesi",
+    storageBucket: "baydogan-ailesi.firebasestorage.app",
+    messagingSenderId: "133252108270",
+    appId: "1:133252108270:web:5f5df29bf3213fe6d088ff"
+  };
+  var fbReady = false, db = null, auth = null, isAdmin = false, _pendingCloudMigration = false;
+  // Soyağacı yalnız aile yöneticisine açık (aynı Firebase projesini başka siteler de kullanıyor)
+  var FAMILY_ADMINS = ['abdllhbydgn@gmail.com'];
+  function isFamilyAdmin(user){ return !!(user && user.email && FAMILY_ADMINS.indexOf(user.email.toLowerCase()) !== -1); }
+  var _treeStarted = false;
+  function setGate(state){
+    var g = document.getElementById('treeGate');
+    if (!g) return;
+    g.setAttribute('data-state', state);
+    document.body.classList.toggle('tree-locked', state !== 'open');
+  }
+  function startTree(){
+    if (_treeStarted) return;
+    _treeStarted = true;
+    load();
+    render();
+    setTimeout(resetView, 30);
+  }
+  function lockTree(){
+    // Yetkisiz kişide bu tarayıcıda kalmış eski soyağacı kopyası da silinir
+    try { localStorage.removeItem('baydogan_soyagaci_v1'); localStorage.removeItem('baydogan_icerik'); } catch(e){}
+    setGate('denied');
+  }
+  try {
+    firebase.initializeApp(firebaseConfig);
+    db = firebase.firestore();
+    // Bulut verisi bu tarayıcıda saklanır: sonraki açılışlarda fotoğraflar/soyağacı beklemeden anında gelir
+    if (db.enablePersistence) db.enablePersistence({ synchronizeTabs:true }).catch(function(e){ console.warn('Çevrimdışı önbellek açılamadı:', e && e.code); });
+    auth = firebase.auth();
+    fbReady = true;
+  } catch (e) {
+    console.warn('Firebase başlatılamadı — veriler sadece bu tarayıcıda tutulacak:', e);
+  }
+
+  // ================= ADMİN GİRİŞİ =================
+  var pendingAfterLogin = null;
+  window.openAuthModal = function(onSuccess){
+    pendingAfterLogin = onSuccess || null;
+    document.getElementById('authError').classList.remove('show');
+    document.getElementById('authInfo').classList.remove('show');
+    // ═══ YENİ ═══ "Beni Hatırla": son kullanılan e-posta hazır gelir, imleç doğrudan şifreye gider
+    // (şifreyi tarayıcının kendi şifre yöneticisi doldurur — güvenlik için sitede saklanmaz). /
+    // ═══ NEW ═══ "Remember me": the last e-mail is prefilled and focus goes straight to the password
+    // (the browser's own password manager fills it — never stored by the site, for security).
+    var savedEmail = '';
+    try { savedEmail = localStorage.getItem('baydogan_admin_email') || ''; } catch(e){}
+    document.getElementById('authEmail').value = savedEmail;
+    document.getElementById('authPass').value = '';
+    document.getElementById('authScrim').classList.add('open');
+    setTimeout(function(){ document.getElementById(savedEmail ? 'authPass' : 'authEmail').focus(); }, 50);
+  };
+  window.closeAuthModal = function(){
+    if (window.togglePass) togglePass(false);
+    document.getElementById('authScrim').classList.remove('open');
+    pendingAfterLogin = null;
+  };
+  window.submitLogin = function(){
+    if (!fbReady){ alert('Firebase ayarları tamamlanmadan giriş yapılamaz.'); return; }
+    var email = document.getElementById('authEmail').value.trim();
+    var pass = document.getElementById('authPass').value;
+    var errEl = document.getElementById('authError');
+    var btn = document.getElementById('authSubmitBtn');
+    if (!email || !pass){ errEl.textContent = 'Lütfen e-posta ve şifre girin.'; errEl.classList.add('show'); return; }
+    document.getElementById('authInfo').classList.remove('show');
+    btn.disabled = true; btn.textContent = 'Giriş yapılıyor...';
+    // ═══ YENİ ═══ "Beni Hatırla" — bkz. index.html'deki aynı mantık (ana sayfayla tutarlı olsun
+    // diye buraya da eklendi).
+    var rememberEl = document.getElementById('authRemember');
+    var remember = !rememberEl || rememberEl.checked;
+    var persistence = remember ? firebase.auth.Auth.Persistence.LOCAL : firebase.auth.Auth.Persistence.SESSION;
+    auth.setPersistence(persistence).then(function(){
+      return auth.signInWithEmailAndPassword(email, pass);
+    }).then(function(){
+      btn.disabled = false; btn.textContent = 'Giriş Yap';
+      try { if (remember) localStorage.setItem('baydogan_admin_email', email); else localStorage.removeItem('baydogan_admin_email'); } catch(e){}
+      closeAuthModal();
+      if (pendingAfterLogin){ var fn = pendingAfterLogin; pendingAfterLogin = null; fn(); }
+    }).catch(function(err){
+      btn.disabled = false; btn.textContent = 'Giriş Yap';
+      var code = err && err.code;
+      var msg;
+      if (code === 'auth/invalid-email') msg = 'E-posta adresi geçerli görünmüyor, lütfen kontrol edin.';
+      else if (code === 'auth/user-not-found') msg = 'Bu e-posta ile kayıtlı bir yönetici hesabı bulunamadı.';
+      else if (code === 'auth/wrong-password' || code === 'auth/invalid-credential' || code === 'auth/invalid-login-credentials') msg = 'Şifre hatalı. Aşağıdaki "Şifremi Unuttum" düğmesiyle yeni şifre isteyebilirsiniz.';
+      else if (code === 'auth/too-many-requests') msg = 'Çok fazla başarısız deneme yapıldı, lütfen birkaç dakika sonra tekrar deneyin.';
+      else if (code === 'auth/user-disabled') msg = 'Bu hesap devre dışı bırakılmış.';
+      else msg = 'Giriş başarısız: e-posta ya da şifre hatalı.';
+      errEl.textContent = msg;
+      errEl.classList.add('show');
+      console.error(err);
+    });
+  };
+  document.getElementById('authPass').addEventListener('keydown', function(e){ if (e.key === 'Enter') submitLogin(); });
+  window.togglePass = function(show){
+    var p = document.getElementById('authPass'), b = document.getElementById('authEye');
+    if (typeof show !== 'boolean') show = p.type === 'password';
+    p.type = show ? 'text' : 'password';
+    var ad = show ? 'Şifreyi gizle' : 'Şifreyi göster';
+    b.setAttribute('aria-pressed', show); b.setAttribute('aria-label', ad); b.title = ad;
+  };
+  window.sendPasswordReset = function(){
+    var errEl = document.getElementById('authError');
+    var infoEl = document.getElementById('authInfo');
+    errEl.classList.remove('show');
+    infoEl.classList.remove('show');
+    if (!fbReady){ errEl.textContent = 'Firebase ayarları tamamlanmadan bu işlem yapılamaz.'; errEl.classList.add('show'); return; }
+    var email = document.getElementById('authEmail').value.trim();
+    if (!email){ errEl.textContent = 'Şifre sıfırlama e-postası gönderebilmek için önce e-posta adresinizi yazın.'; errEl.classList.add('show'); return; }
+    var btn = document.getElementById('authForgotBtn');
+    btn.disabled = true;
+    auth.sendPasswordResetEmail(email).then(function(){
+      btn.disabled = false;
+      infoEl.textContent = 'Şifre sıfırlama bağlantısı ' + email + ' adresine gönderildi. Gelen kutunuzu (ve spam/gereksiz klasörünü) kontrol edin.';
+      infoEl.classList.add('show');
+    }).catch(function(err){
+      btn.disabled = false;
+      var code = err && err.code;
+      if (code === 'auth/invalid-email') errEl.textContent = 'E-posta adresi geçerli görünmüyor, lütfen kontrol edin.';
+      else if (code === 'auth/user-not-found') errEl.textContent = 'Bu e-posta ile kayıtlı bir yönetici hesabı bulunamadı.';
+      else errEl.textContent = 'Şifre sıfırlama e-postası gönderilemedi, lütfen tekrar deneyin.';
+      errEl.classList.add('show');
+      console.error(err);
+    });
+  };
+  var adminToggle = document.getElementById('adminToggle');
+  var adminToggleLabel = document.getElementById('adminToggleLabel');
+  // ═══ YENİ ═══ Sayfa açılırken Firebase kayıtlı oturumu birkaç yüz milisaniyede geri yükler.
+  // Bu sürede düğmeye basılırsa artık giriş kutusu hemen açılmıyor; oturum kontrolü bitince
+  // (zaten girişliyse) hiçbir şey sormadan yönetici moduna geçiliyor. /
+  // ═══ NEW ═══ On page load Firebase restores the saved session within a few hundred ms. A click
+  // during that window no longer pops the login box; once the check finishes (and you're already
+  // signed in) admin mode simply turns on without asking.
+  var authResolved = false, loginWanted = false;
+  if (fbReady) adminToggleLabel.textContent = 'Oturum kontrol ediliyor…';
+  adminToggle.addEventListener('click', function(){
+    if (fbReady && !authResolved){ loginWanted = true; return; }
+    if (isAdmin){
+      if (confirm('Oturumu kapatmak istiyor musunuz?')){
+        // Çıkışta bu tarayıcıdaki aile verisi kopyası da silinir
+        try { localStorage.removeItem('baydogan_hero_cache'); localStorage.removeItem('baydogan_soyagaci_v1'); localStorage.removeItem('baydogan_icerik'); } catch(e){}
+        auth.signOut().then(function(){ return db.terminate && db.terminate(); }).then(function(){ return db.clearPersistence && db.clearPersistence(); }).catch(function(){}).then(function(){ location.reload(); });
+      }
+    } else {
+      openAuthModal(null);
+    }
+  });
+  if (fbReady){
+    auth.onAuthStateChanged(function(user){
+      isAdmin = isFamilyAdmin(user);
+      if (user && !isAdmin) auth.signOut();
+      if (isAdmin){ setGate('open'); startTree(); }
+      else if (_treeStarted){ location.reload(); return; }
+      else lockTree();
+      if (!authResolved){
+        authResolved = true;
+        if (loginWanted && !isAdmin) setTimeout(function(){ openAuthModal(null); }, 0);
+        loginWanted = false;
+      }
+      adminToggle.classList.toggle('is-admin', isAdmin);
+      adminToggleLabel.textContent = isAdmin ? 'Çıkış Yap' : 'Aile Girişi';
+      adminToggle.title = isAdmin ? ((user && user.email) || '') + ' — oturumu kapat' : 'Aile hesabıyla giriş yap';
+      var tgIc = adminToggle.querySelector('svg');
+      if (tgIc) tgIc.innerHTML = isAdmin ? '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/>' : '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>';
+      document.body.classList.toggle('is-admin', isAdmin);
+      // ═══ YENİ ═══ Yönetici girişi yapılınca, daha önce bulut boşken bu tarayıcıda bulunup
+      // buluta taşınamamış (isAdmin olmadığı için ertelenmiş) veri varsa şimdi taşınır. /
+      // ═══ NEW ═══ Once admin logs in, if there was data in this browser that couldn't be migrated
+      // to the cloud earlier (deferred because isAdmin wasn't true yet), it's migrated now.
+      if (isAdmin && _pendingCloudMigration && typeof syncAllPersonsToCloud === 'function'){
+        _pendingCloudMigration = false;
+        syncAllPersonsToCloud();
+        showToast('☁️ Bu tarayıcıdaki soyağacı verileriniz buluta taşındı.');
+      }
+    });
+  } else {
+    adminToggleLabel.textContent = 'Bulut Bağlantısı Yok';
+  }
+
+  // ================= CONFIG =================
+  var STORAGE_KEY = 'baydogan_soyagaci_v1';
+  var FORMER_GAP = 70;
+  var CARD_W = 180, CARD_H = 256, COUPLE_GAP = 16, H_GAP = 46, V_GAP = 130, ROW_TOP_PAD = 130, SIDE_PAD = 80;
+  var PHOTO_MAX_DIM = 320; // px — uploaded photos are downsized before being stored
+  var COLORS = ['#33465C','#8C3B34','#5C6B49','#B9862F','#A15750','#6B2C27','#3E5A73','#6B4A34'];
+
+  // ================= STATE =================
+  var persons = [];        // {id,name,gender,birthDate,deathDate,photo,bio,fatherId,motherId,spouseId}
+  var byId = {};
+  var pan = { x:0, y:0 }, zoom = 1;
+  var editingId = null;    // person currently open in the edit form (null = adding new)
+  var pendingAutoLink = null; // { mode:'parent'|'sibling'|'formerSpouse', refId, role } — set by openAdd*Form, consumed by link/save functions
+  var pendingPhoto = '';   // base64 photo staged in the edit form
+
+  // established and the first snapshot has arrived; before that, the local cache is used.
+  var _cloudSynced = false;
+  var _lastKnownCloudIds = null;
+  function loadLocalCache(){
+    try{
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (raw){
+        var data = JSON.parse(raw);
+        persons = Array.isArray(data.persons) ? data.persons : [];
+        // ═══ YENİ ═══ Eski sürümden kalan açık/kapalı durumları yok sayılır — yeni başlangıç görünümü
+        // (anne-baba açık) herkeste bir kez uygulanır. /
+        // ═══ NEW ═══ Open/closed states from the old version are ignored — the new default view
+        // (parents open) applies once for everyone.
+        if (data.viewV === 2){
+          if (data.expandedUp && typeof data.expandedUp === 'object') expandedUp = data.expandedUp;
+          if (data.expandedDown && typeof data.expandedDown === 'object') expandedDown = data.expandedDown;
+          if (Object.keys(expandedUp).length || Object.keys(expandedDown).length) _rootDefaultsInitialized = true;
+        }
+      }
+    } catch(e){
+      console.error('Soyağacı yerel önbelleği okunamadı:', e);
+      persons = [];
+    }
+    rebuildIndex();
+  }
+  function load(){
+    // 1) Önce yerel önbellek anında gösterilir (bulut yanıtı gelene kadar boş ekran görünmesin). /
+    //    1) The local cache is shown instantly first (so the screen isn't empty while waiting on
+    //       the cloud response).
+    loadLocalCache();
+    if (!fbReady){
+      // Bulut yoksa (Firebase yüklenemedi), eski (sadece yerel) davranış aynen sürer /
+      // No cloud (Firebase failed to load) — falls back to the old (local-only) behavior as before
+      return;
+    }
+    // 2) Bulut aboneliği — 'soyagaci_persons' koleksiyonundaki her değişiklik anında yansır. /
+    //    2) Cloud subscription — every change in the 'soyagaci_persons' collection reflects instantly.
+    db.collection('soyagaci_persons').onSnapshot(function(snap){
+      // Boş önbellek sonucu 'bulut boş' sayılmaz: tohum veri gerçek kayıtların üstüne yazılmasın.
+      if (snap.empty && snap.metadata.fromCache) return;
+      var fromCloud = [];
+      var ids = {};
+      snap.forEach(function(doc){ var d = doc.data(); d.id = doc.id; ids[doc.id] = true; fromCloud.push(d); });
+      _lastKnownCloudIds = ids;
+      if (fromCloud.length > 0){
+        // Bulutta veri var — artık ana kaynak bu /
+        // Cloud already has data — this is now the source of truth
+        persons = fromCloud;
+        // ═══ YENİ ═══ Buluttaki veride belgedeki kişiler henüz yoksa eklenir; yönetici girişliyse
+        // hemen buluta yazılır, değilse giriş yapılınca yazılır (ziyaretçiler yine de görür). /
+        // ═══ NEW ═══ If the cloud data doesn't have the document's people yet, they're merged in;
+        // written to the cloud right away for an admin, otherwise on login (visitors still see them).
+        rebuildIndex();
+        saveLocalCache();
+        render();
+      } else if (!_cloudSynced && persons.length > 0){
+        // ═══ YENİ ═══ Bulut boş ama bu tarayıcıda daha önce (localStorage'da) girilmiş veri var —
+        // bu, sayfanın İLK KEZ buluta bağlandığı an: mevcut yerel veri buluta taşınır. Ancak bu
+        // yazma işlemi için yönetici girişi gerekir (Firestore kuralları); giriş henüz yapılmadıysa
+        // taşıma, giriş yapılana kadar ertelenir (bkz. onAuthStateChanged). /
+        // ═══ NEW ═══ Cloud is empty but this browser already has data (from localStorage) — this is
+        // the FIRST time the page connects to the cloud: the existing local data is migrated up.
+        // But that write requires admin login (Firestore rules); if not logged in yet, the
+        // migration is deferred until login happens (see onAuthStateChanged).
+        if (isAdmin) syncAllPersonsToCloud(); else _pendingCloudMigration = true;
+      } else if (!_cloudSynced){
+        render();
+      }
+      _cloudSynced = true;
+    }, function(err){
+      console.error('Soyağacı buluttan okunamadı:', err);
+      showToast('⚠️ Bulut verisi okunamadı, bu tarayıcıdaki son bilinen veriler gösteriliyor.');
+    });
+  }
+  function saveLocalCache(){
+    try{
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ persons: persons, expandedUp: expandedUp, expandedDown: expandedDown, viewV: 2, savedAt: new Date().toISOString() }));
+    } catch(e){
+      console.error('Soyağacı verisi yerel olarak kaydedilemedi:', e);
+      showToast('⚠️ Kaydetme başarısız — tarayıcı depolama alanı dolu olabilir.');
+    }
+  }
+  // Tüm 'persons' dizisini buluta yazar (batch) — bulutta artık olmayan kişileri de siler. /
+  // Writes the whole 'persons' array to the cloud (batch) — also deletes people no longer present.
+  function syncAllPersonsToCloud(){
+    if (!fbReady || !isAdmin) return;
+    try{
+      var batch = db.batch();
+      var currentIds = {};
+      persons.forEach(function(p){
+        currentIds[p.id] = true;
+        batch.set(db.collection('soyagaci_persons').doc(p.id), p);
+      });
+      if (_lastKnownCloudIds){
+        Object.keys(_lastKnownCloudIds).forEach(function(id){
+          if (!currentIds[id]) batch.delete(db.collection('soyagaci_persons').doc(id));
+        });
+      }
+      batch.commit().catch(function(err){
+        console.error('Soyağacı buluta kaydedilemedi:', err);
+        // ═══ YENİ ═══ 'permission-denied' ayrı gösteriliyor — bunun sebebi internet değil, Firebase
+        // Console'daki Firestore kurallarında 'soyagaci_persons' koleksiyonu için izin eksikliğidir. /
+        // ═══ NEW ═══ 'permission-denied' is called out separately — the cause isn't the internet
+        // connection, it's a missing Firestore rule for the 'soyagaci_persons' collection in the
+        // Firebase Console.
+        if (err && err.code === 'permission-denied'){
+          showToast('🔒 Buluta kaydedilemedi: Firestore kurallarında "soyagaci_persons" için izin eksik. Firebase Console’dan kuralları güncelleyin.');
+        } else {
+          showToast('⚠️ Değişiklik buluta kaydedilemedi — internet bağlantınızı kontrol edin.');
+        }
+      });
+    } catch(e){ console.error(e); }
+  }
+  function save(){
+    saveLocalCache();
+    if (fbReady && isAdmin) syncAllPersonsToCloud();
+  }
+  function rebuildIndex(){
+    byId = {};
+    persons.forEach(function(p){ byId[p.id] = p; });
+  }
+  function uid(){ return 'p_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2,7); }
+
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2600);
+  }
+
+  // ================= HELPERS =================
+  function initial(name){ return (name||'?').trim().charAt(0).toUpperCase(); }
+  function colorFor(id){
+    var idx = 0, s = id || '';
+    for (var i=0;i<s.length;i++) idx += s.charCodeAt(i);
+    return COLORS[idx % COLORS.length];
+  }
+  function tint(hex){
+    // very light tint of the accent color, used as avatar background
+    return hex + '22';
+  }
+  function getSpouse(id){ var p = byId[id]; return p && p.spouseId ? byId[p.spouseId] : null; }
+  function getFormerSpouses(id){
+    var p = byId[id];
+    if (!p || !Array.isArray(p.formerSpouseIds)) return [];
+    return p.formerSpouseIds.map(function(fid){ return byId[fid]; }).filter(Boolean);
+  }
+  function getChildren(id){
+    return persons.filter(function(p){ return p.fatherId === id || p.motherId === id; });
+  }
+
+  // ================= BABA TARAFI / ANNE TARAFI (LINEAGE SIDE) =================
+  // ═══ YENİ ═══ Site sahibi (referans kişi, varsayılan 'abdullah') temel alınarak her kişinin
+  // "Baba Tarafı", "Anne Tarafı" ya da "Doğrudan Soy" (referans kişinin kendisi, eşi, alt soyu)
+  // olduğu hesaplanır. Bu, ağaçtaki kart renklerini ve profildeki soy listelerini besler. /
+  // ═══ NEW ═══ Relative to a reference person (defaults to 'abdullah'), computes whether each
+  // person is on the "Father's Side", "Mother's Side", or "Direct Line" (the reference person
+  // themself, their spouse, or their descendants). Feeds the tree's card colors and the profile's
+  // lineage lists.
+  var LINEAGE_REF_ID = 'abdullah';
+  var LINEAGE_COLORS = { paternal: '#33465C', maternal: '#A15750', direct: '#B9862F', inlaw: '#4E6B5A', none: null };
+  var LINEAGE_LABELS = {
+    paternal: { tr: 'Baba Tarafı', en: "Father's Side", ar: 'جهة الأب' },
+    maternal: { tr: 'Anne Tarafı', en: "Mother's Side", ar: 'جهة الأم' },
+    inlaw: { tr: 'Eşinin Ailesi', en: "Spouse's Family", ar: 'عائلة الزوجة' },
+    direct: { tr: 'Doğrudan Soy', en: 'Direct Line', ar: 'النسل المباشر' }
+  };
+  var lineageSide = {}; // id -> 'paternal' | 'maternal' | 'direct' | undefined
+
+  function computeLineageSides(){
+    lineageSide = {};
+    var ref = byId[LINEAGE_REF_ID];
+    if (!ref) return;
+    lineageSide[ref.id] = 'direct';
+    if (ref.spouseId) lineageSide[ref.spouseId] = 'direct';
+    // aşağı doğru tüm alt soy / all descendants downward
+    (function markDescendants(id){
+      getChildren(id).forEach(function(c){
+        if (lineageSide[c.id]) return;
+        lineageSide[c.id] = 'direct';
+        if (c.spouseId && !lineageSide[c.spouseId]) lineageSide[c.spouseId] = 'direct';
+        markDescendants(c.id);
+      });
+    })(ref.id);
+
+    // bir tarafın (baba/anne) TÜM genişletilmiş ailesini (atalar + kardeşler + onların soyu) işaretler,
+    // referans kişiye geri dönmeden / marks a side's ENTIRE extended family (ancestors + their
+    // siblings + those siblings' descendants), never crossing back through the reference person
+    function floodSide(startId, side){
+      if (!startId || lineageSide[startId]) return;
+      var queue = [startId];
+      var seen = {};
+      while (queue.length){
+        var id = queue.shift();
+        if (seen[id] || id === ref.id) continue;
+        // ═══ DÜZELTİLDİ ═══ Bir taraftan (ör. baba) akış, EŞİ (ör. anne) üzerinden karşı tarafın
+        // TÜM soyunu yanlışlıkla kendi tarafına katıyordu — çünkü kişinin eşi de kuyruğa ekleniyor,
+        // o eş de referans kişinin DİĞER ebeveyniyse (anne), onun kendi atalarına doğru akış aynı
+        // (yanlış) tarafla devam ediyordu. Artık bir akış, başlangıç noktası olmadığı sürece
+        // referansın DİĞER ebeveynini asla ele geçiremiyor — o kendi akışında (floodSide çağrısında)
+        // doğru şekilde işaretlenir. /
+        // ═══ FIXED ═══ A flood starting from one side (e.g. father) was crossing through his SPOUSE
+        // (e.g. mother) and incorrectly claiming her ENTIRE ancestry too — because a person's spouse
+        // gets queued, and if that spouse happened to be the reference person's OTHER parent, the
+        // flood continued into her own ancestors with the same (wrong) side. Now a flood can never
+        // claim the reference's OTHER parent unless it's literally where that flood started — she
+        // gets correctly tagged by her OWN floodSide() call instead.
+        if (id !== startId && (id === ref.fatherId || id === ref.motherId)) continue;
+        seen[id] = true;
+        if (!lineageSide[id]) lineageSide[id] = side;
+        var p = byId[id];
+        if (!p) continue;
+        if (p.fatherId) queue.push(p.fatherId);
+        if (p.motherId) queue.push(p.motherId);
+        if (p.spouseId) queue.push(p.spouseId);
+        getChildren(id).forEach(function(c){ queue.push(c.id); });
+      }
+    }
+    // Kökün kardeşleri doğrudan soy (baba/anne tarafı taramasından ÖNCE) /
+    // The root's siblings are direct line (BEFORE the father/mother side flood)
+    siblingsOf(ref.id).forEach(function(s){ if (!lineageSide[s.id]) lineageSide[s.id] = 'direct'; });
+    floodSide(ref.fatherId, 'paternal');
+    floodSide(ref.motherId, 'maternal');
+    // ═══ YENİ ═══ Eski eş(ler) doğrudan soy rengini alır; eşin anne-babası ve ataları "Eşinin
+    // Ailesi" (yeşil) olarak işaretlenir. /
+    // ═══ NEW ═══ Former spouse(s) get the direct-line color; the spouse's parents and ancestors are
+    // marked as "Spouse's Family" (green).
+    getFormerSpouses(ref.id).forEach(function(fs){ if (!lineageSide[fs.id]) lineageSide[fs.id] = 'direct'; });
+    var sp = ref.spouseId ? byId[ref.spouseId] : null;
+    if (sp){
+      // Eşin kardeşleri ve atalarının kardeşleri de "Eşinin Ailesi" / Spouse's siblings and her
+      // ancestors' siblings are "Spouse's Family" too
+      siblingsOf(sp.id).forEach(function(s){ if (!lineageSide[s.id]) lineageSide[s.id] = 'inlaw'; });
+      (function markUp(id){
+        var q = byId[id];
+        if (!q) return;
+        [q.fatherId, q.motherId].forEach(function(pid){
+          if (pid && byId[pid] && !lineageSide[pid]){
+            lineageSide[pid] = 'inlaw';
+            siblingsOf(pid).forEach(function(s){ if (!lineageSide[s.id]) lineageSide[s.id] = 'inlaw'; });
+            markUp(pid);
+          }
+        });
+      })(sp.id);
+    }
+  }
+
+  // ═══ Belirli bir kişinin BABA hattını (kendisinden yukarı) veya ANNE hattını sırayla listeler /
+  // Lists a given person's FATHER line (upward) or MOTHER line, in order
+  function getAncestorChain(personId, which){
+    var chain = [];
+    var cur = byId[personId];
+    var seen = {};
+    while (cur){
+      var nextId = which === 'father' ? cur.fatherId : cur.motherId;
+      if (!nextId || seen[nextId]) break;
+      seen[nextId] = true;
+      var next = byId[nextId];
+      if (!next) break;
+      chain.push(next);
+      cur = next;
+    }
+    return chain;
+  }
+  // ═══ Bir kişinin TÜM alt soyunu (çocuklar, torunlar...) nesil derinliğiyle birlikte döndürür /
+  // Returns a person's ENTIRE descendant tree (children, grandchildren...) with generation depth
+  function getDescendantTree(personId){
+    var out = [];
+    var seen = {};
+    (function walk(id, depth){
+      getChildren(id).forEach(function(c){
+        if (seen[c.id]) return;
+        seen[c.id] = true;
+        out.push({ person: c, depth: depth });
+        walk(c.id, depth + 1);
+      });
+    })(personId, 1);
+    return out;
+  }
+  function getCoupleChildren(id1, id2){
+    var map = {}, out = [];
+    persons.forEach(function(p){
+      var parents = [p.fatherId, p.motherId].filter(Boolean);
+      if (parents.indexOf(id1) !== -1 || (id2 && parents.indexOf(id2) !== -1)){
+        if (!map[p.id]){ map[p.id] = true; out.push(p); }
+      }
+    });
+    return out;
+  }
+  function fmtDate(d){
+    if (!d) return '';
+    var parts = d.split('-');
+    if (parts.length !== 3) return d;
+    return parts[2] + '.' + parts[1] + '.' + parts[0];
+  }
+  function fmtYear(d){ if(!d) return ''; return d.split('-')[0]; }
+  function lifeSpan(p){
+    if (!p.birthDate && !p.deathDate) return '';
+    var b = fmtYear(p.birthDate) || '?';
+    return p.deathDate ? (b + ' – ' + fmtYear(p.deathDate)) : ('d. ' + b);
+  }
+  var MONTHS_TR = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+  function fmtLong(d){
+    if (!d) return '';
+    var a = d.split('-');
+    if (a.length !== 3) return d;
+    return parseInt(a[2], 10) + ' ' + MONTHS_TR[parseInt(a[1], 10) - 1] + ' ' + a[0];
+  }
+  // Ömür (yıl) — gün/ay tahminiyse "yaklaşık" / Lifespan in years — "approx." if day/month estimated
+  function ageAtDeath(p){
+    if (!p.birthDate || !p.deathDate) return '';
+    var b = p.birthDate.split('-').map(Number), d = p.deathDate.split('-').map(Number);
+    if (p.birthApprox) return 'yaklaşık ' + (d[0] - b[0]) + ' yıl';
+    return (d[0] - b[0] - ((d[1] < b[1] || (d[1] === b[1] && d[2] < b[2])) ? 1 : 0)) + ' yıl';
+  }
+
+  // ================= LAYOUT =================
+  var visited, positions, generations, maxGen, minGen;
+  var previouslyVisible = {}; // id -> true: bir önceki render'da görünürdü (giriş animasyonu için) / was visible in the previous render (for entrance animation)
+
+  // ═══ YENİ ═══ Merkezi çift (root) — varsayılan olarak 'abdullah'. Sayfa ilk açıldığında sadece bu
+  // çift ve (varsa) onların çocukları görünür; ebeveyn/çocuk dalları kartlardaki ok düğmeleriyle
+  // açılıp kapanır. /
+  // ═══ NEW ═══ The central (root) couple — defaults to 'abdullah'. On first load only this couple
+  // and (if any) their children are shown; parent/child branches expand and collapse via the arrow
+  // buttons on each card.
+  var ROOT_ID = 'abdullah';
+  var expandedUp = {};   // personId -> true: bu kişinin ebeveyn çifti üstte gösteriliyor / this person's parent-couple is shown above
+  var expandedDown = {}; // personId -> true: bu kişinin (ya da eşinin) çocukları altta gösteriliyor / this person's (or spouse's) children are shown below
+  var _rootDefaultsInitialized = false;
+  function ensureRootDefaults(){
+    if (_rootDefaultsInitialized) return;
+    _rootDefaultsInitialized = true;
+    if (byId[ROOT_ID]){ expandedDown[ROOT_ID] = true; expandedUp[ROOT_ID] = true; }
+  }
+  // ═══ YENİ ═══ Tümünü aç / Tümünü kapat (başlangıç görünümüne dön) /
+  // ═══ NEW ═══ Expand all / Collapse all (back to the default view)
+  window.expandAllBranches = function(){
+    persons.forEach(function(p){
+      if (hasParents(p)) expandedUp[p.id] = true;
+      if (hasAnyChildren(p)) expandedDown[p.id] = true;
+    });
+    saveLocalCache(); render(); setTimeout(resetView, 30);
+  };
+  window.collapseAllBranches = function(){
+    expandedUp = {}; expandedDown = {}; _rootDefaultsInitialized = false;
+    saveLocalCache(); render(); setTimeout(resetView, 30);
+  };
+  function isDead(p){ return !!(p && (p.deathDate || p.deceased)); }
+  function hasParents(p){ return !!(p && (p.fatherId || p.motherId)); }
+  function hasAnyChildren(p){ return !!(p && getChildren(p.id).length); }
+
+  function computeLayout(){
+    visited = {};
+    positions = {};
+    generations = {};
+    maxGen = 0; minGen = 0;
+    var root = byId[ROOT_ID];
+    if (!root){
+      // referans kişi silinmişse, ilk kişiyi kök yap / if the reference person was deleted, fall back to the first person
+      root = persons[0];
+    }
+    if (!root) return { width: CARD_W };
+    var rootSpouse = getSpouse(root.id);
+
+    // ---- aşağı doğru (çocuklar/torunlar) / downward (children/grandchildren) ----
+    visited[root.id] = true; if (rootSpouse) visited[rootSpouse.id] = true;
+    var downLayout = layoutDown(root.id, rootSpouse ? rootSpouse.id : null);
+
+    // ---- yukarı doğru (kökün her iki tarafının ebeveynleri, ayrı ayrı) /
+    // upward (each side of the root's own ancestors, independently) ----
+    var upRoot = layoutUp(root.id);
+    var upSpouse = rootSpouse ? layoutUp(rootSpouse.id) : null;
+
+    var rootUnitWidth = rootSpouse ? (CARD_W * 2 + COUPLE_GAP) : CARD_W;
+    var upTotalWidth = (upRoot ? upRoot.width : CARD_W) + (rootSpouse ? COUPLE_GAP + (upSpouse ? upSpouse.width : CARD_W) : 0);
+    var totalWidth = Math.max(downLayout.width, rootUnitWidth, upTotalWidth);
+
+    var canvasCenter = totalWidth / 2;
+    // kök çifti ortala / center the root couple
+    var rootX = canvasCenter - rootUnitWidth / 2;
+    placeDown(downLayout, rootX, 0);
+
+    // ═══ DÜZELTİLDİ ═══ Yukarı dallar artık kökün HAM kart konumuna göre değil, her iki tarafın
+    // GEREKTİRDİĞİ (çakışmasız) genişliğe göre, ortak merkeze göre yerleştiriliyor. Önceden, kişi
+    // çiftinin kartları birbirine yakın olduğu için (ör. baba tarafı + anne tarafı ebeveynleri),
+    // iki tarafın ebeveyn çiftleri üst üste biniyordu. /
+    // ═══ FIXED ═══ The upward branches are no longer anchored to the root member's RAW card
+    // position — they're anchored using each side's REQUIRED (non-overlapping) width, centered on
+    // the shared canvas center. Previously, because the couple's own cards sit close together, both
+    // sides' parent-couples could land on top of each other.
+    var upRootWidth = upRoot ? upRoot.width : CARD_W;
+    var upSpouseWidth = rootSpouse ? (upSpouse ? upSpouse.width : CARD_W) : 0;
+    var upCombinedWidth = upRootWidth + (rootSpouse ? COUPLE_GAP + upSpouseWidth : 0);
+    var upStartX = canvasCenter - upCombinedWidth / 2;
+    placeUp(root.id, upStartX + upRootWidth / 2, -1);
+    if (rootSpouse){
+      placeUp(rootSpouse.id, upStartX + upRootWidth + COUPLE_GAP + upSpouseWidth / 2, -1);
+    }
+
+    // ═══ YENİ ═══ Kök kişinin eski eş(ler)i, kök kartının SOLUNA yerleştirilir; o evlilikten olan
+    // çocuklar da bu çiftin altından bağlanır (bkz. render). /
+    // ═══ NEW ═══ The root's former spouse(s) are placed to the LEFT of the root card; children of
+    // that marriage connect from under that pair (see render).
+    var rootPos = positions[root.id];
+    if (rootPos){
+      getFormerSpouses(root.id).forEach(function(fs, i){
+        if (positions[fs.id]) return;
+        positions[fs.id] = { x: rootPos.x - (i + 1) * (CARD_W + FORMER_GAP), y: rootPos.y };
+        generations[fs.id] = 0;
+        visited[fs.id] = true;
+      });
+      // ═══ YENİ ═══ Kökün ve eşinin kardeşleri: kökünküler en sola, eşininkiler en sağa. /
+      // ═══ NEW ═══ Siblings of the root and of the spouse: root's far left, spouse's far right.
+      var row0 = Object.keys(positions).filter(function(id){ return generations[id] === 0 || positions[id].y === rootPos.y; });
+      var leftX = Math.min.apply(null, row0.map(function(id){ return positions[id].x; }));
+      var rightX = Math.max.apply(null, row0.map(function(id){ return positions[id].x; }));
+      shownSiblings(root.id).filter(function(s){ return !visited[s.id]; }).reverse().forEach(function(s, i){
+        positions[s.id] = { x: leftX - (i + 1) * (CARD_W + H_GAP) - (getFormerSpouses(root.id).length ? H_GAP : 0), y: rootPos.y };
+        generations[s.id] = 0; visited[s.id] = true;
+      });
+      if (rootSpouse){
+        shownSiblings(rootSpouse.id).filter(function(s){ return !visited[s.id]; }).forEach(function(s, i){
+          positions[s.id] = { x: rightX + (i + 1) * (CARD_W + H_GAP), y: rootPos.y };
+          generations[s.id] = 0; visited[s.id] = true;
+        });
+      }
+    }
+
+    // ═══ YENİ ═══ Sola taşan kartlar olursa her şey sağa kaydırılır. /
+    // ═══ NEW ═══ If any card spills to the left, everything shifts right.
+    var minX = Infinity, maxX = -Infinity;
+    Object.keys(positions).forEach(function(id){
+      minX = Math.min(minX, positions[id].x);
+      maxX = Math.max(maxX, positions[id].x + CARD_W);
+    });
+    if (!isFinite(minX)) return { width: totalWidth };
+    Object.keys(positions).forEach(function(id){ positions[id].x -= minX; });
+    return { width: Math.max(maxX - minX, CARD_W) };
+  }
+
+  // ---------------- AŞAĞI (çocuklar) / DOWNWARD (children) ----------------
+  function layoutDown(personId, spouseId){
+    var ids = spouseId ? [personId, spouseId] : [personId];
+    var unitWidth = spouseId ? (CARD_W * 2 + COUPLE_GAP) : CARD_W;
+    var expand = !!(expandedDown[personId] || (spouseId && expandedDown[spouseId]));
+    var children = expand ? getCoupleChildren(personId, spouseId) : [];
+    // ═══ YENİ ═══ Çocuklar doğum tarihine göre sıralanır; eski eşten olan çocuklar (eski eş solda
+    // durduğu için) önce gelir. /
+    // ═══ NEW ═══ Children are sorted by birth date; children of a former spouse come first (since
+    // the former spouse sits on the left).
+    var formerIds = {};
+    getFormerSpouses(personId).forEach(function(f){ formerIds[f.id] = true; });
+    children = children.slice().sort(function(a, b){
+      var fa = (formerIds[a.motherId] || formerIds[a.fatherId]) ? 0 : 1;
+      var fb = (formerIds[b.motherId] || formerIds[b.fatherId]) ? 0 : 1;
+      if (fa !== fb) return fa - fb;
+      return String(a.birthDate || '9999').localeCompare(String(b.birthDate || '9999'));
+    });
+    var childLayouts = [], childrenWidth = 0;
+    children.forEach(function(child){
+      if (visited[child.id]) return;
+      visited[child.id] = true;
+      var childSpouse = getSpouse(child.id);
+      if (childSpouse) visited[childSpouse.id] = true;
+      var cl = layoutDown(child.id, childSpouse ? childSpouse.id : null);
+      cl.offsetX = childrenWidth;
+      childrenWidth += cl.width + H_GAP;
+      childLayouts.push(cl);
+    });
+    if (childrenWidth > 0) childrenWidth -= H_GAP;
+    return { ids: ids, width: Math.max(unitWidth, childrenWidth), unitWidth: unitWidth, childLayouts: childLayouts, childrenWidth: childrenWidth };
+  }
+  function placeDown(layout, xStart, gen){
+    if (gen > maxGen) maxGen = gen;
+    var unitX = xStart + (layout.width - layout.unitWidth) / 2;
+    var cx = unitX;
+    layout.ids.forEach(function(id){
+      positions[id] = { x: cx, y: gen * (CARD_H + V_GAP) };
+      generations[id] = gen;
+      cx += CARD_W + COUPLE_GAP;
+    });
+    var childrenX = xStart + (layout.width - layout.childrenWidth) / 2;
+    layout.childLayouts.forEach(function(cl){
+      placeDown(cl, childrenX + cl.offsetX, gen + 1);
+    });
+  }
+
+  // ---------------- YUKARI (ebeveynler, kişi bazında) / UPWARD (parents, per-person) ----------------
+  // ═══ YENİ (KARDEŞLER) ═══ Bir kişinin anne-babası açıldığında, o anne-babanın DİĞER çocukları
+  // (kişinin kardeşleri) da aynı sırada gösterilir: baba tarafında kişinin soluna, anne tarafında
+  // sağına. Önceden kardeş kaydediliyor ama ağaçta hiç çizilmiyordu. /
+  // ═══ NEW (SIBLINGS) ═══ When a person's parents are opened, the parents' OTHER children (the
+  // person's siblings) are shown on the same row: to the left on the father's side, to the right on
+  // the mother's side. Siblings used to be saved but were never drawn in the tree.
+  function siblingsOf(id){
+    var p = byId[id];
+    if (!p || !hasParents(p)) return [];
+    return persons.filter(function(x){
+      return x.id !== id && ((p.fatherId && x.fatherId === p.fatherId) || (p.motherId && x.motherId === p.motherId));
+    }).sort(function(a, b){ return String(a.birthDate || '9999').localeCompare(String(b.birthDate || '9999')); });
+  }
+  function shownSiblings(id){ return expandedUp[id] ? siblingsOf(id) : []; }
+  function groupW(n){ return CARD_W + n * (CARD_W + H_GAP); }
+  function parentsW(id, seen){
+    var p = byId[id];
+    if (!p || !expandedUp[id] || !hasParents(p)) return 0;
+    seen = seen || {};
+    if (seen[id]) return 0;
+    seen[id] = true;
+    var f = p.fatherId ? byId[p.fatherId] : null, m = p.motherId ? byId[p.motherId] : null;
+    var fw = f ? blockW(f.id, seen) : 0, mw = m ? blockW(m.id, seen) : 0;
+    return fw + (f && m ? COUPLE_GAP : 0) + mw;
+  }
+  function blockW(id, seen){ return Math.max(groupW(shownSiblings(id).length), parentsW(id, seen)); }
+  function layoutUp(personId){
+    var w = parentsW(personId);
+    return { width: Math.max(CARD_W, w), expanded: w > 0 };
+  }
+  // personId'nin anne-babasını (ve onların kardeşlerini) centerX etrafına, gen satırına yerleştirir /
+  // Places personId's parents (and their siblings) around centerX on row gen
+  function placeUp(personId, centerX, gen){
+    var p = byId[personId];
+    var pw = parentsW(personId);
+    if (!pw) return;
+    if (gen < minGen) minGen = gen;
+    var f = p.fatherId ? byId[p.fatherId] : null, m = p.motherId ? byId[p.motherId] : null;
+    var fw = f ? blockW(f.id) : 0, mw = m ? blockW(m.id) : 0;
+    var start = centerX - pw / 2;
+    if (f) placeBlock(f.id, start, fw, gen, 'left');
+    if (m) placeBlock(m.id, start + fw + (f ? COUPLE_GAP : 0), mw, gen, 'right');
+  }
+  function placeBlock(id, bx, W, gen, side){
+    if (visited[id]) return;
+    var sibs = shownSiblings(id).filter(function(s){ return !visited[s.id]; });
+    var G = groupW(sibs.length);
+    var gs = bx + (W - G) / 2;
+    var order = side === 'left' ? sibs.concat([byId[id]]) : [byId[id]].concat(sibs);
+    order.forEach(function(q, i){
+      visited[q.id] = true;
+      positions[q.id] = { x: gs + i * (CARD_W + H_GAP), y: gen * (CARD_H + V_GAP) };
+      generations[q.id] = gen;
+    });
+    placeUp(id, gs + G / 2, gen - 1);
+  }
+
+  // ================= RENDER =================
+  function render(){
+    rebuildIndex();
+    computeLineageSides();
+    var canvas = document.getElementById('treeCanvas');
+    var svg = document.getElementById('connectorsSvg');
+    var emptyState = document.getElementById('emptyState');
+
+    // clear (keep the svg element itself, wipe its children + any cards/labels)
+    Array.prototype.slice.call(canvas.querySelectorAll('.person-card, .spouse-heart, .gen-row-label')).forEach(function(el){ el.remove(); });
+    svg.innerHTML = '';
+
+    if (persons.length === 0){
+      emptyState.style.display = 'block';
+      canvas.style.width = '0px'; canvas.style.height = '0px';
+      return;
+    }
+    emptyState.style.display = 'none';
+    ensureRootDefaults();
+
+    var layoutInfo = computeLayout();
+    // ═══ YENİ ═══ Kök nesli 0 kabul edilir; ebeveynler negatif, alt soy pozitif nesillere gider.
+    // Tüm Y konumlarını kaydırarak en üstteki (negatif) kart bile ekranda pozitif kalır. /
+    // ═══ NEW ═══ The root generation is 0; ancestors go negative, descendants go positive. All Y
+    // positions are shifted so even the topmost (negative) card stays within positive canvas space.
+    var shiftY = ROW_TOP_PAD - minGen * (CARD_H + V_GAP);
+    Object.keys(positions).forEach(function(id){ positions[id].y += shiftY; });
+
+    var totalW = SIDE_PAD * 2 + layoutInfo.width;
+    var totalH = ROW_TOP_PAD + (maxGen - minGen + 1) * (CARD_H + V_GAP);
+    canvas.style.width = totalW + 'px';
+    canvas.style.height = totalH + 'px';
+    svg.setAttribute('width', totalW);
+    svg.setAttribute('height', totalH);
+
+    // shift everything by SIDE_PAD so nothing sits at x=0
+    var shiftX = SIDE_PAD;
+
+    // ---- generation row labels (köke göre — 0=kök, negatif=üst nesil, pozitif=alt nesil) /
+    // (relative to root — 0=root, negative=ancestor generation, positive=descendant generation) ----
+    function genLabel(g){
+      if (g === 0) return 'Kök Nesli';
+      if (g < 0) return (-g) + '. Üst Nesil';
+      return g + '. Alt Nesil';
+    }
+    for (var g = minGen; g <= maxGen; g++){
+      var lbl = document.createElement('div');
+      lbl.className = 'gen-row-label';
+      lbl.style.left = '4px';
+      lbl.style.top = (shiftY + g*(CARD_H+V_GAP) + CARD_H/2 - 12) + 'px';
+      lbl.textContent = genLabel(g);
+      canvas.appendChild(lbl);
+    }
+
+    // ---- connector lines (draw first, under cards) ----
+    persons.forEach(function(p){
+      var pos = positions[p.id];
+      if (!pos) return;
+      var spouse = getSpouse(p.id);
+      if (spouse && positions[spouse.id] && p.id < spouse.id){
+        var sp1 = positions[p.id], sp2 = positions[spouse.id];
+        var y = sp1.y + CARD_H/2;
+        var x1 = Math.min(sp1.x, sp2.x) + CARD_W + shiftX, x2 = Math.max(sp1.x, sp2.x) + shiftX;
+        var lineEl = document.createElementNS('http://www.w3.org/2000/svg','line');
+        lineEl.setAttribute('x1', x1); lineEl.setAttribute('y1', y);
+        lineEl.setAttribute('x2', x2); lineEl.setAttribute('y2', y);
+        lineEl.setAttribute('stroke', '#6B4A34'); lineEl.setAttribute('stroke-width','2.5');
+        svg.appendChild(lineEl);
+      }
+    });
+
+    // parent -> children curved connectors, drawn once per couple/parent unit
+    var handled = {};
+    persons.forEach(function(p){
+      var pos = positions[p.id];
+      if (!pos) return;
+      var spouse = getSpouse(p.id);
+      var key = spouse ? [p.id, spouse.id].sort().join('|') : p.id;
+      if (handled[key]) return;
+      handled[key] = true;
+      var children = getCoupleChildren(p.id, spouse ? spouse.id : null).filter(function(c){ return positions[c.id]; });
+      // ═══ YENİ ═══ Görünen bir eski eşten olan çocuklar burada değil, aşağıda o çiftin altından
+      // bağlanır. / Children of a visible former spouse are connected below, from under that pair.
+      children = children.filter(function(c){
+        var other = c.fatherId === p.id ? c.motherId : (c.motherId === p.id ? c.fatherId : (spouse && c.fatherId === spouse.id ? c.motherId : c.fatherId));
+        var formers = getFormerSpouses(p.id).concat(spouse ? getFormerSpouses(spouse.id) : []);
+        return !formers.some(function(f){ return f.id === other && positions[f.id]; });
+      });
+      if (children.length === 0) return;
+
+      var sPos = spouse && positions[spouse.id];
+      var midX = sPos
+        ? ((Math.min(pos.x, sPos.x) + CARD_W + Math.max(pos.x, sPos.x)) / 2) + shiftX
+        : (pos.x + CARD_W/2) + shiftX;
+      // Eş varsa çizgi evlilik çizgisinden başlar / With a spouse, the line starts at the marriage line
+      var midY = sPos ? pos.y + CARD_H / 2 : pos.y + CARD_H;
+      var busY = pos.y + CARD_H + V_GAP * 0.42;
+      drawChildCurves(midX, midY, busY, children);
+    });
+
+    // ═══ YENİ ═══ Eski eş çiftleri: kesikli evlilik çizgisi + o evlilikten olan çocuklar. /
+    // ═══ NEW ═══ Former-spouse pairs: dashed marriage line + the children of that marriage.
+    persons.forEach(function(p){
+      var pos = positions[p.id];
+      if (!pos) return;
+      getFormerSpouses(p.id).forEach(function(fs){
+        var fPos = positions[fs.id];
+        if (!fPos || p.id > fs.id) return;
+        var leftPos = pos.x < fPos.x ? pos : fPos, rightPos = pos.x < fPos.x ? fPos : pos;
+        var y = leftPos.y + CARD_H / 2;
+        var ln = document.createElementNS('http://www.w3.org/2000/svg','line');
+        ln.setAttribute('x1', leftPos.x + CARD_W + shiftX); ln.setAttribute('y1', y);
+        ln.setAttribute('x2', rightPos.x + shiftX); ln.setAttribute('y2', y);
+        ln.setAttribute('stroke', '#6B4A34'); ln.setAttribute('stroke-width', '2'); ln.setAttribute('class', 'former-line');
+        svg.appendChild(ln);
+        var kids = persons.filter(function(c){
+          return positions[c.id] && ((c.fatherId === p.id && c.motherId === fs.id) || (c.fatherId === fs.id && c.motherId === p.id));
+        });
+        if (!kids.length) return;
+        var midX = (leftPos.x + CARD_W + rightPos.x) / 2 + shiftX;
+        var midY = y;
+        var busY = leftPos.y + CARD_H + V_GAP * 0.42;
+        drawChildCurves(midX, midY, busY, kids);
+      });
+    });
+
+    function drawChildCurves(midX, midY, busY, children){
+
+      // stub down from the couple/parent to the bus line
+      var stub = document.createElementNS('http://www.w3.org/2000/svg','path');
+      stub.setAttribute('d', 'M' + midX + ' ' + midY + ' L' + midX + ' ' + busY);
+      stub.setAttribute('stroke', '#6B4A34'); stub.setAttribute('stroke-width','2'); stub.setAttribute('fill','none');
+      svg.appendChild(stub);
+
+      children.forEach(function(child){
+        var cpos = positions[child.id];
+        // ═══ DÜZELTİLDİ ═══ Çizgi her zaman çocuğun KENDİ kartına iner (eşinin ortasına değil). /
+        // ═══ FIXED ═══ The line always lands on the child's OWN card (not the middle of the couple).
+        var childCenterX = cpos.x + CARD_W/2 + shiftX;
+        var childTopY = cpos.y;
+        var path = document.createElementNS('http://www.w3.org/2000/svg','path');
+        var c1y = busY + (childTopY - busY) * 0.35;
+        var c2y = busY + (childTopY - busY) * 0.75;
+        var d = 'M' + midX + ' ' + busY +
+                ' C ' + midX + ' ' + c1y + ', ' + childCenterX + ' ' + c2y + ', ' + childCenterX + ' ' + childTopY;
+        path.setAttribute('d', d);
+        path.setAttribute('stroke', '#6B4A34'); path.setAttribute('stroke-width','2'); path.setAttribute('fill','none'); path.setAttribute('opacity','0.85');
+        svg.appendChild(path);
+      });
+    }
+
+    // ---- person cards ----
+    persons.forEach(function(p){
+      var pos = positions[p.id];
+      if (!pos) return;
+      // ═══ YENİ ═══ Baba/Anne tarafı hesaplanabiliyorsa o renk kullanılır (lacivert/gül/altın);
+      // aksi halde kişiye özgü sabit renge geri döner. /
+      // ═══ NEW ═══ Uses the paternal/maternal/direct lineage color when computable (navy/rose/gold);
+      // otherwise falls back to the per-person hash color.
+      var side = lineageSide[p.id];
+      var accent = (side && LINEAGE_COLORS[side]) ? LINEAGE_COLORS[side] : colorFor(p.id);
+      var isRoot = (p.id === ROOT_ID) || (byId[ROOT_ID] && p.id === byId[ROOT_ID].spouseId);
+      var isNew = !previouslyVisible[p.id];
+      var card = document.createElement('div');
+      var isFormer = getFormerSpouses(ROOT_ID).some(function(f){ return f.id === p.id; });
+      card.className = 'person-card' + (isDead(p) ? ' pc-deceased' : '') + (p.nameOnly ? ' pc-nameonly' : '') + (isFormer ? ' pc-former' : '') + (isRoot ? ' is-root' : '') + (isNew ? ' card-enter' : '');
+      card.style.left = (pos.x + shiftX) + 'px';
+      card.style.top = pos.y + 'px';
+      card.style.setProperty('--accent', accent);
+      card.style.setProperty('--accent-tint', tint(accent));
+      // ═══ YENİ ═══ Avatar halkası artık cinsiyete göre renkleniyor (erkek: mavi, kadın: pembe) —
+      // üstteki renkli şerit (baba/anne tarafı) ayrı kalıyor, ikisi birbirini bozmuyor. /
+      // ═══ NEW ═══ The avatar ring is now colored by gender (male: blue, female: pink) — the top
+      // accent bar (paternal/maternal side) stays separate, the two don't clash.
+      var genderColor = p.gender === 'M' ? '#2E6FE0' : p.gender === 'F' ? '#E85D9E' : null;
+      if (genderColor){
+        card.style.setProperty('--gender-color', genderColor);
+        card.style.setProperty('--gender-tint', tint(genderColor));
+      }
+      card.dataset.id = p.id;
+      var upOpen = !!expandedUp[p.id];
+      var downOpen = !!(expandedDown[p.id] || (p.spouseId && expandedDown[p.spouseId]));
+      // Anne-babası başka bir dal üzerinden zaten görünüyorsa (ör. kardeş kartı) ok gösterilmez /
+      // No arrow if the parents are already shown through another branch (e.g. a sibling's card)
+      var showUpToggle = hasParents(p) && (!!expandedUp[p.id] || !((p.fatherId && positions[p.fatherId]) || (p.motherId && positions[p.motherId])));
+      // ═══ DÜZELTİLDİ ═══ Aşağı ok yalnızca kök kuşak ve altında anlamlı (atalarda çocuklar zaten
+      // yukarı dal üzerinden görünüyor); eski eşte de gösterilmez. /
+      // ═══ FIXED ═══ The down arrow only makes sense at the root generation and below (ancestors'
+      // children are already shown via the upward branch); not shown on a former spouse either.
+      var showDownToggle = hasAnyChildren(p) && (generations[p.id] || 0) >= 0 && !isFormer;
+      card.innerHTML =
+        (showUpToggle ? '<div class="pc-toggle pc-toggle-up'+(upOpen?' open':'')+'" data-toggle="up" title="'+(upOpen?'Ebeveynleri Gizle':'Ebeveynleri Göster')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="18 15 12 9 6 15"/></svg></div>' : '') +
+        '<div class="pc-avatar-wrap" data-photo="1" title="'+(isAdmin ? 'Fotoğraf eklemek için tıklayın' : '')+'"><div class="pc-avatar">' +
+          (p.photo ? '<img src="'+p.photo+'" alt="">' : '<span class="pc-initial">'+initial(p.name)+'</span>') +
+        '</div><span class="pc-photo-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7.5 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3.5z"/><circle cx="12" cy="13" r="3.5"/></svg></span></div>' +
+        (p.kin ? '<div class="pc-kin">'+escapeHtml(p.kin)+'</div>' : '') +
+        '<div class="pc-name">'+escapeHtml(p.name)+'</div>' +
+        (p.nameOnly
+          ? '<div class="pc-dates">Yalnızca adı biliniyor</div>'
+          : cardFacts(p)) +
+        (isDead(p) ? '<div class="pc-deceased-tag">Aramızdan ayrıldı</div>' : '') +
+        '<button type="button" class="pc-addsib admin-only-el" data-addsib="1" title="Kardeş ekle" aria-label="Kardeş ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M19 8v6M16 11h6"/></svg></button>' +
+        (showDownToggle ? '<div class="pc-toggle pc-toggle-down'+(downOpen?' open':'')+'" data-toggle="down" title="'+(downOpen?'Çocukları Gizle':'Çocukları Göster')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg></div>' : '');
+      card.addEventListener('click', function(e){
+        if (e.target.closest('[data-addsib]')){ e.stopPropagation(); openAddSiblingForm(p.id); return; }
+        var toggleEl = e.target.closest('.pc-toggle');
+        if (toggleEl){
+          e.stopPropagation();
+          if (toggleEl.dataset.toggle === 'up'){ expandedUp[p.id] = !expandedUp[p.id]; }
+          else { expandedDown[p.id] = !(expandedDown[p.id] || (p.spouseId && expandedDown[p.spouseId])); if (p.spouseId) delete expandedDown[p.spouseId]; }
+          // ═══ DÜZELTİLDİ ═══ Bir dal açılıp kapanınca ağaç yeniden diziliyor; önceden görünüm yerinde
+          // kaldığı için kalan kartlar ekranın dışına kayıyor ve "her şey kapandı" gibi görünüyordu.
+          // Artık tıklanan kart ekranda AYNI yerde kalıyor. Açık/kapalı durumu yalnızca bu tarayıcıda
+          // tutulduğu için buluta gereksiz kayıt da yapılmıyor. /
+          // ═══ FIXED ═══ Toggling a branch reflows the tree; the view used to stay put, so the remaining
+          // cards slid off-screen and it looked like "everything closed". The clicked card now stays at
+          // the SAME spot on screen. Open/closed state is per-browser, so no needless cloud write either.
+          var before = card.getBoundingClientRect();
+          saveLocalCache();
+          render();
+          var after = document.querySelector('.person-card[data-id="' + p.id + '"]');
+          if (after){
+            var r2 = after.getBoundingClientRect();
+            pan.x += before.left - r2.left;
+            pan.y += before.top - r2.top;
+            updateTransform();
+          }
+          return;
+        }
+        // ═══ YENİ ═══ Yönetici avatara tıklarsa doğrudan fotoğraf seçer; ziyaretçi için profil açılır. /
+        // ═══ NEW ═══ An admin clicking the avatar picks a photo directly; for visitors the profile opens.
+        if (isAdmin && e.target.closest('[data-photo]')){
+          e.stopPropagation();
+          quickPhotoTargetId = p.id;
+          document.getElementById('quickPhotoInput').click();
+          return;
+        }
+        openProfile(p.id);
+      });
+      canvas.appendChild(card);
+    });
+
+    // spouse heart badges
+    handled = {};
+    persons.forEach(function(p){
+      var spouse = getSpouse(p.id);
+      if (!spouse || !positions[p.id] || !positions[spouse.id]) return;
+      var key = [p.id, spouse.id].sort().join('|');
+      if (handled[key]) return;
+      handled[key] = true;
+      var left = byId[key.split('|')[0]], right = byId[key.split('|')[1]];
+      var leftPos = positions[left.id];
+      var heart = document.createElement('div');
+      heart.className = 'spouse-heart';
+      heart.style.left = (leftPos.x + CARD_W - 11 + shiftX) + 'px';
+      heart.style.top = (leftPos.y + CARD_H/2 - 11) + 'px';
+      heart.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.7-10-9.3C.6 8.4 2.4 5 6 5c2 0 3.4 1.1 4 2.2C10.6 6.1 12 5 14 5c3.6 0 5.4 3.4 4 6.7C19.5 16.3 12 21 12 21z"/></svg>';
+      canvas.appendChild(heart);
+    });
+
+    // ═══ YENİ ═══ Yeni beliren kartları hafif bir "büyüyerek belirme" animasyonuyla göster /
+    // ═══ NEW ═══ Play a gentle scale-in entrance animation for newly revealed cards
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        canvas.querySelectorAll('.person-card.card-enter').forEach(function(el){ el.classList.remove('card-enter'); });
+      });
+    });
+    previouslyVisible = {};
+    Object.keys(positions).forEach(function(id){ previouslyVisible[id] = true; });
+
+    updateTransform();
+  }
+
+  // ═══ YENİ ═══ Kartta tam doğum/ölüm tarihi ve doğum yeri. Gün/ay tahmini olan eski kayıtlarda
+  // yalnızca yıl yazılır. / Full birth/death dates and birthplace on the card. Old records whose
+  // day/month is estimated show the year only.
+  function cardDate(d, approx){ return approx ? fmtYear(d) : fmtDate(d); }
+  function cardFacts(p){
+    var rows = '';
+    if (p.birthDate) rows += '<div class="pc-fact"><span>Doğum</span><b>' + cardDate(p.birthDate, p.birthApprox) + '</b></div>';
+    if (p.birthPlace) rows += '<div class="pc-fact"><span>Doğum yeri</span><b>' + escapeHtml(p.birthPlace) + '</b></div>';
+    if (p.deathDate) rows += '<div class="pc-fact"><span>Ölüm</span><b>' + fmtDate(p.deathDate) + '</b></div>';
+    else if (p.deceased) rows += '<div class="pc-fact"><span>Ölüm</span><b>Kayıtlı değil</b></div>';
+    return rows ? '<div class="pc-facts">' + rows + '</div>' : '<div class="pc-dates">&nbsp;</div>';
+  }
+  function escapeHtml(s){
+    return String(s||'').replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  // ================= PAN / ZOOM =================
+  function updateTransform(){
+    var canvas = document.getElementById('treeCanvas');
+    canvas.style.transform = 'translate(' + pan.x + 'px,' + pan.y + 'px) scale(' + zoom + ')';
+    document.getElementById('zoomPct').textContent = Math.round(zoom * 100) + '%';
+  }
+  // ═══ DÜZELTİLDİ (26.09.2026) ═══ KÖK NEDEN: bu iki fonksiyon (+/-/Sıfırla butonları) sayfanın
+  // ana IIFE kapsamı İÇİNDE tanımlıydı ama "window." ile dışarı açılmamıştı. HTML'deki
+  // onclick="zoomBy(...)" / onclick="resetView()" öznitelikleri ise GENEL (global) kapsamda
+  // çalışır — bu yüzden butona her tıklandığında sessizce "zoomBy is not defined" hatası
+  // fırlatılıyor, hiçbir şey olmuyordu. Diğer tüm butonlar (Kişi Ekle, Düzenle, vb.) zaten
+  // window.xxx = ... şeklinde tanımlıydı, sadece bu ikisi unutulmuştu. /
+  // ═══ FIXED (Sep 26, 2026) ═══ ROOT CAUSE: these two functions (the +/-/Reset zoom buttons) were
+  // defined INSIDE the page's main IIFE scope but never exposed via "window.". The HTML's
+  // onclick="zoomBy(...)" / onclick="resetView()" attributes run in the GLOBAL scope — so every
+  // click silently threw "zoomBy is not defined" and nothing happened. Every other button (Add
+  // Person, Edit, etc.) was already properly exposed as window.xxx = ...; only these two were
+  // missed.
+  function zoomBy(delta, cx, cy){
+    var vp = document.getElementById('viewport');
+    var rect = vp.getBoundingClientRect();
+    var px = cx != null ? cx - rect.left : rect.width/2;
+    var py = cy != null ? cy - rect.top : rect.height/2;
+    var oldZoom = zoom;
+    zoom = Math.min(2.4, Math.max(0.25, zoom + delta));
+    var scaleRatio = zoom / oldZoom;
+    pan.x = px - (px - pan.x) * scaleRatio;
+    pan.y = py - (py - pan.y) * scaleRatio;
+    updateTransform();
+  }
+  window.zoomBy = zoomBy;
+  function resetView(){
+    var vp = document.getElementById('viewport');
+    var canvas = document.getElementById('treeCanvas');
+    var rect = vp.getBoundingClientRect();
+    var cw = parseFloat(canvas.style.width) || rect.width;
+    var ch = parseFloat(canvas.style.height) || rect.height;
+    // ═══ YENİ ═══ Ağaç hem genişliğe hem yüksekliğe sığdırılır (en az %30). /
+    // ═══ NEW ═══ The tree is fitted to both width and height (minimum 30%).
+    var topbarH = 80;
+    zoom = Math.min(1, rect.width / (cw + 100), (rect.height - topbarH - 30) / (ch + 20));
+    if (!isFinite(zoom) || zoom <= 0) zoom = 1;
+    zoom = Math.max(0.3, zoom);
+    pan.x = (rect.width - cw * zoom) / 2;
+    if (ch * zoom <= rect.height - topbarH - 30){
+      pan.y = topbarH + (rect.height - topbarH - ch * zoom) / 2;
+      updateTransform();
+      return;
+    }
+    // ═══ DÜZELTİLDİ ═══ Artık her zaman tuvalin en üstünü değil, KÖK çiftini (siz ve eşinizi)
+    // dikeyde ortalıyor — ebeveynler yukarı açıldığında bile "Sıfırla" sizi bulur. /
+    // ═══ FIXED ═══ Now always vertically centers on the ROOT couple (you and your spouse) instead
+    // of always pinning to the top of the canvas — even with ancestors expanded above, "Reset"
+    // finds you.
+    var rootPos = byId[ROOT_ID] && positions[ROOT_ID];
+    if (rootPos){
+      pan.y = rect.height / 2 - (rootPos.y + CARD_H / 2) * zoom;
+    } else {
+      pan.y = 40;
+    }
+    updateTransform();
+  }
+  window.resetView = resetView;
+
+  function setupPanZoom(){
+    var vp = document.getElementById('viewport');
+    var dragging = false, lastX = 0, lastY = 0, moved = false;
+
+    vp.addEventListener('mousedown', function(e){
+      if (e.target.closest('.person-card')) return;
+      dragging = true; moved = false; lastX = e.clientX; lastY = e.clientY;
+      vp.classList.add('grabbing');
+    });
+    window.addEventListener('mousemove', function(e){
+      if (!dragging) return;
+      var dx = e.clientX - lastX, dy = e.clientY - lastY;
+      if (Math.abs(dx) > 2 || Math.abs(dy) > 2) moved = true;
+      pan.x += dx; pan.y += dy; lastX = e.clientX; lastY = e.clientY;
+      updateTransform();
+    });
+    window.addEventListener('mouseup', function(){ dragging = false; vp.classList.remove('grabbing'); });
+
+    vp.addEventListener('wheel', function(e){
+      e.preventDefault();
+      zoomBy(e.deltaY > 0 ? -0.1 : 0.1, e.clientX, e.clientY);
+    }, { passive:false });
+
+    // touch: single-finger pan, two-finger pinch zoom
+    var touchStartDist = 0, touchStartZoom = 1, lastTX = 0, lastTY = 0;
+    vp.addEventListener('touchstart', function(e){
+      if (e.touches.length === 1){
+        lastTX = e.touches[0].clientX; lastTY = e.touches[0].clientY;
+      } else if (e.touches.length === 2){
+        touchStartDist = touchDist(e.touches);
+        touchStartZoom = zoom;
+      }
+    }, { passive:true });
+    vp.addEventListener('touchmove', function(e){
+      if (e.touches.length === 1){
+        var dx = e.touches[0].clientX - lastTX, dy = e.touches[0].clientY - lastTY;
+        pan.x += dx; pan.y += dy;
+        lastTX = e.touches[0].clientX; lastTY = e.touches[0].clientY;
+        updateTransform();
+      } else if (e.touches.length === 2){
+        e.preventDefault();
+        var dist = touchDist(e.touches);
+        zoom = Math.min(2.4, Math.max(0.25, touchStartZoom * (dist / touchStartDist)));
+        updateTransform();
+      }
+    }, { passive:false });
+
+    function touchDist(t){
+      var dx = t[0].clientX - t[1].clientX, dy = t[0].clientY - t[1].clientY;
+      return Math.sqrt(dx*dx + dy*dy);
+    }
+  }
+
+  // ═══ YENİ ═══ Bir kişi şu an gizliyse (dalı kapalıysa), köke kadar olan yolu bulup gereken
+  // "Ebeveynleri Göster" / "Çocukları Göster" durumlarını otomatik açar — böylece arama sonucunda
+  // henüz açılmamış biri seçildiğinde bile ona ulaşılabilir. /
+  // ═══ NEW ═══ If a person is currently hidden (their branch is collapsed), finds the path back to
+  // the root and automatically opens the required "Show Parents" / "Show Children" states — so
+  // selecting a not-yet-expanded person from search still works.
+  function revealPathTo(targetId){
+    var root = byId[ROOT_ID];
+    if (!root || !byId[targetId] || targetId === root.id) return false;
+    var rootSpouse = getSpouse(root.id);
+    if (rootSpouse && targetId === rootSpouse.id) return false;
+    var queue = [{ id: root.id, ups: [], downs: [] }];
+    var seen = { }; seen[root.id] = true;
+    if (rootSpouse){ seen[rootSpouse.id] = true; queue.push({ id: rootSpouse.id, ups: [], downs: [] }); }
+    var guard = 0;
+    while (queue.length && guard++ < 5000){
+      var cur = queue.shift();
+      if (cur.id === targetId){
+        cur.ups.forEach(function(id){ expandedUp[id] = true; });
+        cur.downs.forEach(function(id){ expandedDown[id] = true; });
+        return true;
+      }
+      var p = byId[cur.id];
+      if (!p) continue;
+      [p.fatherId, p.motherId].forEach(function(pid){
+        if (pid && byId[pid] && !seen[pid]){ seen[pid] = true; queue.push({ id: pid, ups: cur.ups.concat([cur.id]), downs: cur.downs }); }
+      });
+      var sp = getSpouse(cur.id);
+      if (sp && !seen[sp.id]){ seen[sp.id] = true; queue.push({ id: sp.id, ups: cur.ups, downs: cur.downs }); }
+      getChildren(cur.id).forEach(function(c){
+        if (!seen[c.id]){ seen[c.id] = true; queue.push({ id: c.id, ups: cur.ups, downs: cur.downs.concat([cur.id]) }); }
+      });
+    }
+    return false;
+  }
+  function focusOnPerson(id){
+    if (!positions[id]){
+      if (revealPathTo(id)) render();
+    }
+    var pos = positions[id];
+    if (!pos) return;
+    var vp = document.getElementById('viewport');
+    var rect = vp.getBoundingClientRect();
+    zoom = 1;
+    pan.x = rect.width/2 - (pos.x + SIDE_PAD + CARD_W/2) * zoom;
+    pan.y = rect.height/2 - (pos.y + CARD_H/2) * zoom;
+    updateTransform();
+    var card = document.querySelector('.person-card[data-id="'+id+'"]');
+    if (card){
+      card.classList.add('highlight');
+      setTimeout(function(){ card.classList.remove('highlight'); }, 2800);
+    }
+  }
+
+  // ================= PROFILE PANEL =================
+  function openProfile(id){
+    var p = byId[id];
+    if (!p) return;
+    var side = lineageSide[p.id];
+    var accent = (side && LINEAGE_COLORS[side]) ? LINEAGE_COLORS[side] : colorFor(p.id);
+    var father = p.fatherId ? byId[p.fatherId] : null;
+    var mother = p.motherId ? byId[p.motherId] : null;
+    var spouse = p.spouseId ? byId[p.spouseId] : null;
+    var formerSpouses = getFormerSpouses(p.id);
+    var children = getChildren(p.id);
+    var siblings = (p.fatherId || p.motherId) ? persons.filter(function(x){
+      return x.id !== p.id && ((p.fatherId && x.fatherId === p.fatherId) || (p.motherId && x.motherId === p.motherId));
+    }) : [];
+
+    var html = '';
+    html += '<div class="profile-avatar-row">';
+    var genderColorProfile = p.gender === 'M' ? '#2E6FE0' : p.gender === 'F' ? '#E85D9E' : accent;
+    html += '<div class="profile-avatar" style="--accent:'+accent+'; --accent-tint:'+tint(accent)+'; --gender-color:'+genderColorProfile+'; --gender-tint:'+tint(genderColorProfile)+'">' +
+      (p.photo ? '<img src="'+p.photo+'">' : '<span class="pc-initial">'+initial(p.name)+'</span>') + '</div>';
+    html += '<div><div class="profile-name">'+escapeHtml(p.name)+'</div>' +
+      '<div class="profile-role" style="--accent:'+accent+'">'+escapeHtml(p.kin || lifeSpan(p) || (p.gender==='M'?'Erkek':p.gender==='F'?'Kadın':'Aile Bireyi'))+'</div>' +
+      (side && LINEAGE_LABELS[side] ? '<div class="profile-side-tag" style="--accent:'+accent+'">'+LINEAGE_LABELS[side].tr+'</div>' : '') +
+      (isDead(p) ? ' <div class="pc-deceased-tag" style="display:inline-block; margin-top:6px;">Aramızdan ayrıldı</div>' : '') +
+      '</div>';
+    html += '</div>';
+
+    // ═══ YENİ ═══ Daha ayrıntılı profil: uzun tarih, doğum yeri, vefat, ömür, nüfus kaydı. /
+    // ═══ NEW ═══ More detailed profile: long dates, birthplace, death, lifespan, civil registry.
+    if (p.nameOnly){
+      html += fieldBlock('Kayıt', 'Belgede yalnızca anne ya da baba adı olarak geçiyor; doğum ve ölüm bilgisi yok.');
+    } else {
+      var birthTxt = p.birthDate ? (p.birthApprox ? (fmtYear(p.birthDate) + ' (gün ve ay tahmini)') : fmtLong(p.birthDate)) : '';
+      html += fieldBlock('Doğum', birthTxt);
+      if (p.birthPlace) html += fieldBlock('Doğum Yeri', p.birthPlace);
+      if (isDead(p)){
+        html += fieldBlock('Vefat', p.deathDate ? fmtLong(p.deathDate) : 'Aramızdan ayrıldı (tarih kayıtlı değil)');
+        var age = ageAtDeath(p);
+        if (age) html += fieldBlock('Ömrü', age);
+      }
+      if (p.registry) html += fieldBlock('Nüfus Kaydı', 'Elazığ · Sivrice · ' + p.registry + ' Köyü');
+    }
+    if (p.generation) html += fieldBlock('Nesil (elle ayarlandı)', p.generation + '. Nesil');
+    html += fieldBlock('Biyografi / Notlar', p.bio);
+
+    var linkChips = '';
+    if (father) linkChips += chipHtml(father, '👨 Baba: ');
+    else linkChips += '<span class="profile-link-chip" style="border-style:dashed;" onclick="openAddParentForm(\''+p.id+'\', \'father\')">➕ Baba Ekle</span>';
+    if (mother) linkChips += chipHtml(mother, '👩 Anne: ');
+    else linkChips += '<span class="profile-link-chip" style="border-style:dashed;" onclick="openAddParentForm(\''+p.id+'\', \'mother\')">➕ Anne Ekle</span>';
+    if (spouse) linkChips += chipHtml(spouse, '💍 Eş: ');
+    formerSpouses.forEach(function(fs){ linkChips += chipHtml(fs, '💔 Eski Eş: '); });
+    linkChips += '<span class="profile-link-chip" style="border-style:dashed;" onclick="openAddFormerSpouseForm(\''+p.id+'\')">➕ Eski Eş Ekle</span>';
+    siblings.forEach(function(s){ linkChips += chipHtml(s, '🧑‍🤝‍🧑 Kardeş: '); });
+    linkChips += '<span class="profile-link-chip" style="border-style:dashed;" onclick="openAddSiblingForm(\''+p.id+'\')">➕ Kardeş Ekle</span>';
+    children.forEach(function(c){ linkChips += chipHtml(c, '🧒 '); });
+    html += '<div class="profile-field"><div class="lbl">Aile Bağlantıları</div>' +
+      '<div class="profile-links">'+linkChips+'</div></div>';
+
+    // Kardeşler: fotoğraflarıyla; yönetici fotoğraf ekleyebilir / yeni kardeş ekleyebilir
+    _profileId = p.id;
+    var sibTiles = siblings.map(function(s){
+      var by = s.birthDate ? String(s.birthDate).slice(0,4) : '';
+      return '<div class="sib-tile" onclick="openProfile(\''+s.id+'\')">' +
+        '<div class="sib-av">' + (s.photo ? '<img src="'+s.photo+'" alt="">' : '<span>'+initial(s.name)+'</span>') +
+        (isAdmin ? '<button type="button" class="sib-cam" title="'+(s.photo?'Fotoğrafı değiştir':'Fotoğraf ekle')+'" onclick="event.stopPropagation(); quickPersonPhoto(\''+s.id+'\')">📷</button>' : '') +
+        '</div><b>'+escapeHtml(s.name)+'</b>' + (by ? '<small>'+by+'</small>' : '') + '</div>';
+    }).join('');
+    if (isAdmin) sibTiles += '<div class="sib-tile sib-add" onclick="openAddSiblingForm(\''+p.id+'\')"><div class="sib-av"><span>＋</span></div><b>Kardeş Ekle</b></div>';
+    if (sibTiles) html += '<div class="profile-field"><div class="lbl">👥 Kardeşler' + (siblings.length ? ' ('+siblings.length+')' : '') + '</div><div class="sib-grid">'+sibTiles+'</div></div>';
+
+    // ═══ YENİ ═══ Baba tarafı soyu / Anne tarafı soyu / Tüm alt soy listeleri /
+    // ═══ NEW ═══ Father's-side lineage / Mother's-side lineage / Full descendant list
+    var fatherChain = getAncestorChain(p.id, 'father');
+    var motherChain = getAncestorChain(p.id, 'mother');
+    var descendants = getDescendantTree(p.id);
+
+    if (fatherChain.length){
+      html += '<div class="profile-field"><div class="lbl">🌳 Baba Tarafı Soyu</div><div class="lineage-list">' +
+        fatherChain.map(function(a, i){ return '<span class="lineage-item" onclick="openProfile(\''+a.id+'\')">' + '›'.repeat(i+1) + ' ' + escapeHtml(a.name) + (lifeSpan(a) ? ' <em>('+lifeSpan(a)+')</em>' : '') + '</span>'; }).join('') +
+        '</div></div>';
+    }
+    if (motherChain.length){
+      html += '<div class="profile-field"><div class="lbl">🌳 Anne Tarafı Soyu</div><div class="lineage-list">' +
+        motherChain.map(function(a, i){ return '<span class="lineage-item" onclick="openProfile(\''+a.id+'\')">' + '›'.repeat(i+1) + ' ' + escapeHtml(a.name) + (lifeSpan(a) ? ' <em>('+lifeSpan(a)+')</em>' : '') + '</span>'; }).join('') +
+        '</div></div>';
+    }
+    if (descendants.length){
+      html += '<div class="profile-field"><div class="lbl">👨‍👩‍👧‍👦 Tüm Alt Soyu ('+descendants.length+' kişi)</div><div class="lineage-list">' +
+        descendants.map(function(d){ return '<span class="lineage-item" style="padding-inline-start:'+(d.depth*14)+'px" onclick="openProfile(\''+d.person.id+'\')">' + '·'.repeat(d.depth) + ' ' + escapeHtml(d.person.name) + (lifeSpan(d.person) ? ' <em>('+lifeSpan(d.person)+')</em>' : '') + '</span>'; }).join('') +
+        '</div></div>';
+    }
+
+    html += '<div class="profile-actions admin-only-el"><button class="btn2 btn2-sib" onclick="openAddSiblingForm(\''+p.id+'\')">👥 Kardeş Ekle</button></div>';
+    html += '<div class="profile-actions">' +
+      '<button class="btn2 btn2-edit" onclick="openEditPersonForm(\''+p.id+'\')">✏️ Düzenle</button>' +
+      '<button class="btn2 btn2-delete" onclick="deletePerson(\''+p.id+'\')">🗑️ Sil</button>' +
+      '</div>';
+
+    document.getElementById('profileBody').innerHTML = html;
+    showPanel('profilePanel');
+  }
+  function fieldBlock(label, value){
+    return '<div class="profile-field"><div class="lbl">'+label+'</div><div class="val'+(value?'':' empty')+'">'+(escapeHtml(value) || 'Belirtilmedi')+'</div></div>';
+  }
+  function chipHtml(person, prefix){
+    return '<span class="profile-link-chip" onclick="openProfile(\''+person.id+'\')">'+prefix+escapeHtml(person.name)+'</span>';
+  }
+  window.openProfile = openProfile;
+  window.deletePerson = function(id){
+    if (!isAdmin){ openAuthModal(function(){ deletePerson(id); }); return; }
+    var p = byId[id];
+    if (!p) return;
+    if (!confirm('"'+p.name+'" kişisini silmek istediğinize emin misiniz? Bu işlem geri alınamaz.')) return;
+    persons = persons.filter(function(x){ return x.id !== id; });
+    delete expandedUp[id];
+    delete expandedDown[id];
+    persons.forEach(function(x){
+      if (x.fatherId === id) x.fatherId = '';
+      if (x.motherId === id) x.motherId = '';
+      if (x.spouseId === id) x.spouseId = '';
+      if (Array.isArray(x.formerSpouseIds) && x.formerSpouseIds.indexOf(id) !== -1){
+        x.formerSpouseIds = x.formerSpouseIds.filter(function(fid){ return fid !== id; });
+      }
+    });
+    save();
+    closeSidePanel();
+    render();
+    showToast('🗑️ "'+p.name+'" silindi.');
+  };
+
+  // ================= EDIT / ADD FORM =================
+  window.openAddPersonForm = function(){
+    if (!isAdmin){ openAuthModal(function(){ openAddPersonForm(); }); return; }
+    editingId = null;
+    pendingAutoLink = null;
+    pendingPhoto = '';
+    document.getElementById('editPanelTitle').textContent = 'Yeni Kişi Ekle';
+    document.getElementById('f-name').value = '';
+    document.getElementById('f-birth').value = '';
+    document.getElementById('f-death').value = '';
+    document.getElementById('f-bio').value = '';
+    document.getElementById('f-generation').value = '';
+    setGender('');
+    ppSetup('father', null); ppSetup('mother', null); ppSetup('spouse', null);
+    pendingFormerSpouseIds = [];
+    ppSetup('formerSpouse', null);
+    renderFormerSpouseChips();
+    renderPhotoPreview('');
+    updateRelationLabels();
+    showPanel('editPanel');
+  };
+  // ═══ YENİ ═══ Bir kişinin profilinde "➕ Baba Ekle" / "➕ Anne Ekle" ile açılır. Önce "bu kişi
+  // zaten ağaçta var mı, yoksa yeni mi?" diye sorar — böylece dedeni/büyükanneni yanlışlıkla iki
+  // kez eklemek yerine, zaten eklediğin kişiyi seçip doğrudan bağlayabilirsin. /
+  // ═══ NEW ═══ Opened from a person's profile via "➕ Add Father" / "➕ Add Mother". First asks
+  // "is this person already in the tree, or new?" — so you can link an already-added grandparent
+  // instead of accidentally creating a duplicate.
+  window.openAddParentForm = function(childId, role){
+    if (!isAdmin){ openAuthModal(function(){ openAddParentForm(childId, role); }); return; }
+    pendingAutoLink = { mode: 'parent', refId: childId, role: role };
+    var child = byId[childId];
+    var roleLabel = role === 'father' ? 'Baba' : 'Anne';
+    document.getElementById('parentChoiceTitle').textContent = (child ? child.name : '') + ' — ' + roleLabel + ' Ekle';
+    document.getElementById('parentChoiceLabel').textContent = (child ? child.name : 'Bu kişi') + '\u2019nin ' + roleLabel.toLowerCase() + 'sı ağaçta varsa ismini yazıp listeden seçin; yoksa adını yazıp “Yeni Kişi Ekle”ye basın.';
+    // Döngü önlemek için: çocuğun kendisi ve tüm altsoyu listeden hariç tutulur /
+    // Prevent cycles: the child themself and all their descendants are excluded from the list
+    var exclude = {}; exclude[childId] = true;
+    (function collectDescendants(id){
+      getChildren(id).forEach(function(c){ if (!exclude[c.id]){ exclude[c.id] = true; collectDescendants(c.id); } });
+    })(childId);
+    ppSetup('parentChoice', exclude);
+    showPanel('parentChoicePanel');
+  };
+  // ═══ YENİ ═══ Bir kişinin profilinde "➕ Kardeş Ekle" ile açılır — seçilen (ya da yeni eklenen)
+  // kişiye, referans kişiyle AYNI baba/anne bağlantısı otomatik verilir. /
+  // ═══ NEW ═══ Opened from a person's profile via "➕ Add Sibling" — the selected (or newly added)
+  // person automatically gets the SAME father/mother links as the reference person.
+  window.openAddSiblingForm = function(refId){
+    if (!isAdmin){ openAuthModal(function(){ openAddSiblingForm(refId); }); return; }
+    var ref = byId[refId];
+    if (!ref) return;
+    // ═══ YENİ ═══ Anne-babası kayıtlı olmayan birine (ör. kayınvalide) de kardeş eklenebilsin diye,
+    // izin alınarak adsız bir anne-baba kaydı oluşturulur; adları sonradan düzenlenebilir. /
+    // ═══ NEW ═══ So a sibling can be added even when no parents are recorded (e.g. a spouse), an
+    // unnamed parent pair is created with permission; their names can be edited later.
+    if (!ref.fatherId && !ref.motherId){
+      if (!confirm(ref.name + ' için anne-baba kaydı yok. Kardeşler ortak anne-babaya bağlanır.\n\nAdsız bir anne-baba kaydı oluşturulsun mu? (Adlarını sonra "Düzenle" ile girebilirsiniz.)')) return;
+      var fid = uid(), mid = uid();
+      var first = (ref.name || '').split(' ')[0];
+      persons.push(P({ id:fid, name:'Baba (adı girilmedi)', gender:'M', nameOnly:true, kin: first + ' ve kardeşlerinin babası', spouseId: mid }));
+      persons.push(P({ id:mid, name:'Anne (adı girilmedi)', gender:'F', nameOnly:true, kin: first + ' ve kardeşlerinin annesi', spouseId: fid }));
+      ref.fatherId = fid; ref.motherId = mid;
+      rebuildIndex();
+      save();
+    }
+    expandedUp[refId] = true;
+    pendingAutoLink = { mode: 'sibling', refId: refId };
+    document.getElementById('parentChoiceTitle').textContent = (ref.name || '') + ' — Kardeş Ekle';
+    document.getElementById('parentChoiceLabel').textContent = (ref.name || 'Bu kişi') + '\u2019nin kardeşi ağaçta varsa ismini yazıp listeden seçin; yoksa adını yazıp “Yeni Kişi Ekle”ye basın.';
+    var exclude = {}; exclude[refId] = true;
+    if (ref.fatherId) exclude[ref.fatherId] = true;
+    if (ref.motherId) exclude[ref.motherId] = true;
+    (function collectDescendants(id){
+      getChildren(id).forEach(function(c){ if (!exclude[c.id]){ exclude[c.id] = true; collectDescendants(c.id); } });
+    })(refId);
+    ppSetup('parentChoice', exclude);
+    showPanel('parentChoicePanel');
+  };
+  // ═══ YENİ ═══ "➕ Eski Eş Ekle" — seçilen (ya da yeni eklenen) kişi, referans kişinin
+  // formerSpouseIds listesine eklenir (iki yönlü). Ana ağaç bağlantısını (spouseId) etkilemez. /
+  // ═══ NEW ═══ "➕ Add Former Spouse" — the selected (or newly added) person is added to the
+  // reference person's formerSpouseIds list (both directions). Does not touch the main spouseId link.
+  window.openAddFormerSpouseForm = function(refId){
+    if (!isAdmin){ openAuthModal(function(){ openAddFormerSpouseForm(refId); }); return; }
+    var ref = byId[refId];
+    if (!ref) return;
+    pendingAutoLink = { mode: 'formerSpouse', refId: refId };
+    document.getElementById('parentChoiceTitle').textContent = (ref.name || '') + ' — Eski Eş Ekle';
+    document.getElementById('parentChoiceLabel').textContent = (ref.name || 'Bu kişi') + '\u2019nin eski eşi ağaçta varsa ismini yazıp listeden seçin; yoksa adını yazıp “Yeni Kişi Ekle”ye basın.';
+    var exclude = {}; exclude[refId] = true;
+    ppSetup('parentChoice', exclude);
+    showPanel('parentChoicePanel');
+  };
+  function addFormerSpouseLink(refId, otherId){
+    var ref = byId[refId], other = byId[otherId];
+    if (!ref || !other) return;
+    if (!Array.isArray(ref.formerSpouseIds)) ref.formerSpouseIds = [];
+    if (ref.formerSpouseIds.indexOf(otherId) === -1) ref.formerSpouseIds.push(otherId);
+    if (!Array.isArray(other.formerSpouseIds)) other.formerSpouseIds = [];
+    if (other.formerSpouseIds.indexOf(refId) === -1) other.formerSpouseIds.push(refId);
+  }
+  window.linkExistingAsParent = function(){
+    var selectedId = ppValues.parentChoice;
+    if (!selectedId){
+      // Listeden seçilmediyse: yazılan isim ağaçta birebir varsa onu kullan, yoksa bu isimle yeni kişi formunu aç
+      var typed = (document.getElementById('parentChoice-search').value || '').trim();
+      if (!typed){ showToast('⚠️ Bir isim yazın: ağaçta varsa listeden seçin, yoksa yeni kişi olarak eklenir.'); return; }
+      var ex = ppExcludeSets.parentChoice || {}, key = typed.toLocaleLowerCase('tr');
+      var hit = persons.filter(function(x){ return !ex[x.id] && (x.name || '').trim().toLocaleLowerCase('tr') === key; });
+      if (hit.length === 1){ selectedId = hit[0].id; }
+      else { proceedToNewParentForm(typed); return; }
+    }
+    if (!pendingAutoLink) return;
+    var link = pendingAutoLink;
+    var focusId = link.refId;
+    var linkedName = byId[selectedId] ? byId[selectedId].name : '';
+    if (link.mode === 'sibling'){
+      var sib = byId[selectedId], ref = byId[link.refId];
+      sib.fatherId = ref.fatherId || sib.fatherId;
+      sib.motherId = ref.motherId || sib.motherId;
+      expandedUp[link.refId] = true;
+    } else if (link.mode === 'formerSpouse'){
+      addFormerSpouseLink(link.refId, selectedId);
+    } else {
+      var child = byId[link.refId];
+      if (!child) return;
+      if (link.role === 'father') child.fatherId = selectedId; else child.motherId = selectedId;
+    }
+    pendingAutoLink = null;
+    save();
+    closeSidePanel();
+    render();
+    showToast('✅ "'+linkedName+'" bağlandı.');
+    setTimeout(function(){ focusOnPerson(focusId); openProfile(focusId); }, 60);
+  };
+  window.proceedToNewParentForm = function(prefillName){
+    var link = pendingAutoLink; // openAddPersonForm resets pendingPhoto but not pendingAutoLink; preserve it across the panel switch
+    if (typeof prefillName !== 'string'){
+      // "Yeni Kişi Ekle"ye basıldıysa ve listeden kimse seçilmediyse, arama kutusuna yazılan isim forma taşınır
+      var sIn = document.getElementById('parentChoice-search');
+      prefillName = (!ppValues.parentChoice && sIn) ? sIn.value.trim() : '';
+    }
+    openAddPersonForm();
+    pendingAutoLink = link;
+    if (prefillName) document.getElementById('f-name').value = prefillName;
+    var ref = link ? byId[link.refId] : null;
+    if (!link){ return; }
+    if (link.mode === 'sibling'){
+      document.getElementById('editPanelTitle').textContent = 'Kardeş Ekle' + (ref ? ' — ' + ref.name : '');
+    } else if (link.mode === 'formerSpouse'){
+      document.getElementById('editPanelTitle').textContent = 'Eski Eş Ekle' + (ref ? ' — ' + ref.name : '');
+      setGender(ref && ref.gender === 'M' ? 'F' : ref && ref.gender === 'F' ? 'M' : '');
+    } else {
+      var role = link.role || 'father';
+      document.getElementById('editPanelTitle').textContent = (role === 'father' ? 'Baba Ekle' : 'Anne Ekle') + (ref ? ' — ' + ref.name : '');
+      if (role === 'father') setGender('M'); else setGender('F');
+    }
+  };
+  window.openEditPersonForm = function(id){
+    if (!isAdmin){ openAuthModal(function(){ openEditPersonForm(id); }); return; }
+    var p = byId[id];
+    if (!p) return;
+    editingId = id;
+    pendingAutoLink = null;
+    pendingPhoto = p.photo || '';
+    document.getElementById('editPanelTitle').textContent = 'Kişiyi Düzenle';
+    document.getElementById('f-name').value = p.name || '';
+    document.getElementById('f-birth').value = p.birthDate || '';
+    document.getElementById('f-death').value = p.deathDate || '';
+    document.getElementById('f-bio').value = p.bio || '';
+    document.getElementById('f-generation').value = p.generation || '';
+    setGender(p.gender || '');
+    var selfExclude = {}; selfExclude[id] = true;
+    ppSetup('father', selfExclude, p.fatherId);
+    ppSetup('mother', selfExclude, p.motherId);
+    ppSetup('spouse', selfExclude, p.spouseId);
+    pendingFormerSpouseIds = Array.isArray(p.formerSpouseIds) ? p.formerSpouseIds.slice() : [];
+    ppSetup('formerSpouse', selfExclude);
+    renderFormerSpouseChips();
+    renderPhotoPreview(pendingPhoto);
+    updateRelationLabels();
+    showPanel('editPanel');
+  };
+
+  // ================= PERSON PICKER (isim yazarak filtreli arama) =================
+  // ═══ YENİ ═══ Baba/Anne/Eş ve "zaten var mı" alanları artık uzun, kullanışsız bir açılır liste
+  // değil — isim yazdıkça anında filtrelenen bir arama kutusu. Ağaç büyüdükçe (onlarca kişi) doğru
+  // kişiyi bulmak çok daha kolay oluyor. /
+  // ═══ NEW ═══ The Father/Mother/Spouse and "already in tree?" fields are no longer a long,
+  // unwieldy dropdown — they're a live-filtering search box as you type. Much easier to find the
+  // right person as the tree grows to dozens of people.
+  var ppValues = { father: '', mother: '', spouse: '', parentChoice: '', formerSpouse: '' };
+  var ppExcludeSets = { father: null, mother: null, spouse: null, parentChoice: null, formerSpouse: null };
+  var pendingFormerSpouseIds = []; // ═══ YENİ ═══ Düzenleme formunda o an eklenmiş eski eşlerin çalışma listesi / working list of former spouses added within the edit form
+
+  function renderFormerSpouseChips(){
+    var box = document.getElementById('f-former-spouse-chips');
+    if (!box) return;
+    box.innerHTML = pendingFormerSpouseIds.map(function(id){
+      var person = byId[id];
+      var name = person ? person.name : '?';
+      return '<span class="profile-link-chip">💔 ' + escapeHtml(name) + ' <span style="cursor:pointer; font-weight:900; margin-inline-start:4px;" onclick="removeFormerSpouseFromForm(\'' + id + '\')">&times;</span></span>';
+    }).join('') || '<span style="font-size:12px; color:var(--ink-soft); font-style:italic;">Henüz eklenmedi</span>';
+  }
+  window.removeFormerSpouseFromForm = function(id){
+    pendingFormerSpouseIds = pendingFormerSpouseIds.filter(function(x){ return x !== id; });
+    renderFormerSpouseChips();
+  };
+
+  function ppSetup(key, excludeSet, initialId){
+    ppExcludeSets[key] = excludeSet || null;
+    ppValues[key] = initialId || '';
+    var input = document.getElementById(key === 'parentChoice' ? 'parentChoice-search' : 'f-' + key + '-search');
+    if (initialId && byId[initialId]){
+      input.value = byId[initialId].name;
+    } else {
+      input.value = '';
+    }
+    ppUpdateClearBtn(key);
+    document.getElementById((key === 'parentChoice' ? 'parentChoice' : 'f-' + key) + '-dropdown').classList.remove('open');
+  }
+  function ppUpdateClearBtn(key){
+    var btn = document.getElementById(key === 'parentChoice' ? 'parentChoice-clear' : 'f-' + key + '-clear');
+    if (btn) btn.classList.toggle('show', !!ppValues[key]);
+  }
+  window.ppClear = function(key){
+    ppValues[key] = '';
+    var input = document.getElementById(key === 'parentChoice' ? 'parentChoice-search' : 'f-' + key + '-search');
+    input.value = '';
+    ppUpdateClearBtn(key);
+    input.focus();
+  };
+  function ppRenderResults(key, query){
+    var dropdownId = (key === 'parentChoice' ? 'parentChoice' : 'f-' + key) + '-dropdown';
+    var dropdown = document.getElementById(dropdownId);
+    var exclude = ppExcludeSets[key] || {};
+    var q = (query || '').trim().toLowerCase();
+    var matches = persons.filter(function(p){
+      if (exclude[p.id]) return false;
+      if (!q) return true;
+      return p.name.toLowerCase().indexOf(q) !== -1;
+    }).slice(0, 40);
+    if (matches.length === 0){
+      var typedNow = (query || '').trim();
+      dropdown.innerHTML = (key === 'parentChoice' && typedNow)
+        ? '<div class="pp-empty pp-new" onmousedown="event.preventDefault(); proceedToNewParentForm(document.getElementById(\'parentChoice-search\').value.trim())">Ağaçta yok — <b>➕ “' + escapeHtml(typedNow) + '” adıyla yeni kişi ekle</b></div>'
+        : '<div class="pp-empty">' + (persons.length === 0 ? 'Ağaçta henüz kimse yok' : 'Eşleşen kişi yok — "Yeni Kişi Ekle" ile ekleyebilirsiniz') + '</div>';
+    } else {
+      dropdown.innerHTML = matches.map(function(p){
+        var av = p.photo ? '<img src="'+p.photo+'">' : initial(p.name);
+        return '<div class="pp-item" data-id="'+p.id+'" data-key="'+key+'"><span class="pp-avatar">'+av+'</span>' + escapeHtml(p.name) + '</div>';
+      }).join('');
+    }
+    dropdown.classList.add('open');
+  }
+  function ppSelect(key, id){
+    if (key === 'formerSpouse'){
+      if (pendingFormerSpouseIds.indexOf(id) === -1) pendingFormerSpouseIds.push(id);
+      renderFormerSpouseChips();
+      var fsInput = document.getElementById('f-formerSpouse-search');
+      fsInput.value = '';
+      document.getElementById('f-formerSpouse-dropdown').classList.remove('open');
+      return;
+    }
+    ppValues[key] = id;
+    var input = document.getElementById(key === 'parentChoice' ? 'parentChoice-search' : 'f-' + key + '-search');
+    input.value = byId[id] ? byId[id].name : '';
+    document.getElementById((key === 'parentChoice' ? 'parentChoice' : 'f-' + key) + '-dropdown').classList.remove('open');
+    ppUpdateClearBtn(key);
+  }
+  ['father', 'mother', 'spouse', 'parentChoice', 'formerSpouse'].forEach(function(key){
+    var inputId = key === 'parentChoice' ? 'parentChoice-search' : 'f-' + key + '-search';
+    var input = document.getElementById(inputId);
+    if (!input) return;
+    input.addEventListener('focus', function(){ ppRenderResults(key, input.value); });
+    input.addEventListener('input', function(){ ppValues[key] = ''; ppUpdateClearBtn(key); ppRenderResults(key, input.value); });
+    var dropdown = document.getElementById((key === 'parentChoice' ? 'parentChoice' : 'f-' + key) + '-dropdown');
+    dropdown.addEventListener('mousedown', function(e){
+      var item = e.target.closest('.pp-item');
+      if (!item) return;
+      e.preventDefault();
+      ppSelect(key, item.dataset.id);
+    });
+  });
+  document.addEventListener('click', function(e){
+    if (!e.target.closest('.pp-wrap')){
+      document.querySelectorAll('.pp-dropdown.open').forEach(function(d){ d.classList.remove('open'); });
+    }
+  });
+  window.setGender = function(g){
+    document.querySelectorAll('#genderToggle button').forEach(function(b){
+      b.classList.toggle('active', b.dataset.g === g);
+    });
+    document.getElementById('genderToggle').dataset.value = g;
+  };
+  function renderPhotoPreview(dataUrl){
+    var box = document.getElementById('photoPreview');
+    box.innerHTML = dataUrl
+      ? '<img src="'+dataUrl+'">'
+      : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:24px;height:24px;color:var(--ink-soft);"><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/><path d="M12 3v13M12 3l-4 4M12 3l4 4"/></svg>';
+  }
+  // ═══ YENİ ═══ "BABA/ANNE/EŞ" etiketleri artık girilen ada göre canlı güncelleniyor — hangi
+  // kişinin ilişkisini düzenlediğin her zaman net oluyor. /
+  // ═══ NEW ═══ The "FATHER/MOTHER/SPOUSE" labels now update live based on the entered name —
+  // it's always clear whose relationship you're editing.
+  function updateRelationLabels(){
+    var name = document.getElementById('f-name').value.trim();
+    var who = name || 'bu kişi';
+    document.getElementById('f-father-label').textContent = 'Baba (' + who + '\u2019nin babası)';
+    document.getElementById('f-mother-label').textContent = 'Anne (' + who + '\u2019nin annesi)';
+    document.getElementById('f-spouse-label').textContent = 'Eş (' + who + '\u2019nin eşi)';
+  }
+  document.getElementById('f-name').addEventListener('input', updateRelationLabels);
+
+  document.getElementById('photoUploadField').addEventListener('click', function(){ document.getElementById('photoInput').click(); });
+  document.getElementById('photoInput').addEventListener('change', function(e){
+    var file = e.target.files && e.target.files[0];
+    if (!file || !/^image\//.test(file.type)) return;
+    resizeImage(file, PHOTO_MAX_DIM, function(dataUrl){
+      pendingPhoto = dataUrl;
+      renderPhotoPreview(dataUrl);
+    });
+  });
+  // ═══ YENİ ═══ Karttaki avatardan hızlı fotoğraf ekleme (yalnızca yönetici). Fotoğraf küçültülüp
+  // kişinin kaydına yazılır ve buluta kaydedilir. /
+  // ═══ NEW ═══ Quick photo upload from a card's avatar (admin only). The photo is downsized, written
+  // to the person's record and saved to the cloud.
+  var quickPhotoTargetId = null, _profileId = null;
+  window.quickPersonPhoto = function(id){
+    if (!isAdmin){ openAuthModal(null); return; }
+    quickPhotoTargetId = id;
+    document.getElementById('quickPhotoInput').click();
+  };
+  document.getElementById('quickPhotoInput').addEventListener('change', function(e){
+    var file = e.target.files && e.target.files[0];
+    var id = quickPhotoTargetId;
+    e.target.value = '';
+    quickPhotoTargetId = null;
+    if (!file || !id || !byId[id] || !/^image\//.test(file.type)) return;
+    if (!isAdmin){ openAuthModal(null); return; }
+    resizeImage(file, PHOTO_MAX_DIM, function(dataUrl){
+      byId[id].photo = dataUrl;
+      save();
+      render();
+      var pp = document.getElementById('profilePanel');
+      // Bulut kopyası kişi listesini yenileyince profil de güncel fotoğrafla yeniden çizilir
+      setTimeout(function(){ if (_profileId && byId[_profileId] && pp && pp.classList.contains('open')) openProfile(_profileId); }, 600);
+      showToast('📷 "' + byId[id].name + '" için fotoğraf kaydedildi.');
+    });
+  });
+  function resizeImage(file, maxDim, cb){
+    var reader = new FileReader();
+    reader.onload = function(e){
+      var img = new Image();
+      img.onload = function(){
+        var w = img.width, h = img.height;
+        var scale = Math.min(1, maxDim / Math.max(w, h));
+        var cw = Math.round(w * scale), ch = Math.round(h * scale);
+        var canvas = document.createElement('canvas');
+        canvas.width = cw; canvas.height = ch;
+        canvas.getContext('2d').drawImage(img, 0, 0, cw, ch);
+        cb(canvas.toDataURL('image/jpeg', 0.85));
+      };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  window.savePersonForm = function(){
+    var name = document.getElementById('f-name').value.trim();
+    if (!name){
+      showToast('⚠️ Lütfen ad soyad girin.');
+      return;
+    }
+    var gender = document.getElementById('genderToggle').dataset.value || '';
+    var birthDate = document.getElementById('f-birth').value;
+    var deathDate = document.getElementById('f-death').value;
+    var fatherId = ppValues.father;
+    var motherId = ppValues.mother;
+    var spouseId = ppValues.spouse;
+    var bio = document.getElementById('f-bio').value.trim();
+    var genField = document.getElementById('f-generation').value;
+    var generation = genField ? parseInt(genField, 10) : null;
+
+    var id = editingId || uid();
+    var existingIdx = persons.findIndex(function(p){ return p.id === id; });
+    var oldFormerSpouseIds = (existingIdx >= 0 && Array.isArray(persons[existingIdx].formerSpouseIds)) ? persons[existingIdx].formerSpouseIds.slice() : [];
+    var record = {
+      id: id, name: name, gender: gender, birthDate: birthDate, deathDate: deathDate,
+      photo: pendingPhoto, bio: bio, fatherId: fatherId, motherId: motherId, spouseId: spouseId,
+      generation: generation,
+      // ═══ YENİ ═══ Artık formdan (Eski Eşler kutusundan) doğrudan yönetiliyor. /
+      // ═══ NEW ═══ Now managed directly from the form (the Former Spouses box).
+      formerSpouseIds: pendingFormerSpouseIds.slice()
+    };
+
+    // clear old spouse link if it changed
+    if (editingId){
+      var old = byId[editingId];
+      if (old && old.spouseId && old.spouseId !== spouseId){
+        var oldSpouse = byId[old.spouseId];
+        if (oldSpouse && oldSpouse.spouseId === editingId) oldSpouse.spouseId = '';
+      }
+    }
+
+    // ═══ YENİ ═══ Formda olmayan ek alanlar (yakınlık, doğum yeri, nüfus kaydı, vefat bilgisi vb.)
+    // düzenlemede korunur. / Extra fields not in the form are kept when editing.
+    if (existingIdx >= 0){
+      var prev = persons[existingIdx];
+      ['kin','birthPlace','registry','birthApprox','deceased','nameOnly','seedV'].forEach(function(k){
+        if (prev[k] !== undefined) record[k] = prev[k];
+      });
+      if (prev.birthApprox && prev.birthDate !== birthDate) record.birthApprox = false;
+      if (record.nameOnly && (birthDate || deathDate)) record.nameOnly = false;
+    }
+    if (existingIdx >= 0) persons[existingIdx] = record; else persons.push(record);
+    rebuildIndex();
+
+    // keep spouse link symmetric
+    if (spouseId && byId[spouseId]){
+      byId[spouseId].spouseId = id;
+    }
+
+    // ═══ YENİ ═══ Eski eş bağlantılarını çift yönlü senkronize et — eklenen kişide de bu kişi
+    // "eski eş" olarak görünsün, listeden çıkarılan kişide artık görünmesin. /
+    // ═══ NEW ═══ Sync former-spouse links bidirectionally — a newly added person also gets this
+    // person listed as their former spouse, and a removed one no longer does.
+    oldFormerSpouseIds.forEach(function(oldFsId){
+      if (record.formerSpouseIds.indexOf(oldFsId) === -1 && byId[oldFsId] && Array.isArray(byId[oldFsId].formerSpouseIds)){
+        byId[oldFsId].formerSpouseIds = byId[oldFsId].formerSpouseIds.filter(function(x){ return x !== id; });
+      }
+    });
+    record.formerSpouseIds.forEach(function(fsId){
+      var fsPerson = byId[fsId];
+      if (!fsPerson) return;
+      if (!Array.isArray(fsPerson.formerSpouseIds)) fsPerson.formerSpouseIds = [];
+      if (fsPerson.formerSpouseIds.indexOf(id) === -1) fsPerson.formerSpouseIds.push(id);
+    });
+
+    // ═══ YENİ ═══ "Baba/Anne/Kardeş/Eski Eş Ekle" akışından geldiyse, yeni kaydedilen kişiyi
+    // otomatik olarak ilgili bağlantıyla ilişkilendir. /
+    // ═══ NEW ═══ If this came from the "Add Father/Mother/Sibling/Former Spouse" flow, automatically
+    // link the newly-saved person with the corresponding relationship.
+    var focusId = id;
+    if (pendingAutoLink && pendingAutoLink.refId && byId[pendingAutoLink.refId]){
+      var ref = byId[pendingAutoLink.refId];
+      if (pendingAutoLink.mode === 'sibling'){
+        record.fatherId = ref.fatherId || record.fatherId;
+        record.motherId = ref.motherId || record.motherId;
+        expandedUp[pendingAutoLink.refId] = true;
+      } else if (pendingAutoLink.mode === 'formerSpouse'){
+        addFormerSpouseLink(pendingAutoLink.refId, id);
+      } else {
+        if (pendingAutoLink.role === 'father') ref.fatherId = id; else ref.motherId = id;
+      }
+      focusId = pendingAutoLink.refId;
+    }
+    pendingAutoLink = null;
+
+    save();
+    closeSidePanel();
+    render();
+    showToast('✅ "'+name+'" kaydedildi.');
+    setTimeout(function(){ focusOnPerson(focusId); openProfile(focusId); }, 60);
+  };
+
+  // ================= PANELS =================
+  function showPanel(panelId){
+    // ═══ DÜZELTİLDİ ═══ Yeni panel açılırken diğer yan paneller kapanıyor. Önceden profil paneli
+    // açıkken "Kardeş Ekle / Baba Ekle / Anne Ekle / Eski Eş Ekle" tıklanınca seçim paneli profilin
+    // ARKASINDA açılıyor, hiçbir şey olmuyormuş gibi görünüyordu. /
+    // ═══ FIXED ═══ Other side panels close when a new one opens. Previously, clicking "Add Sibling /
+    // Father / Mother / Former Spouse" from the profile opened the choice panel BEHIND the profile,
+    // so it looked like nothing happened.
+    document.querySelectorAll('.side-panel.open').forEach(function(el){ if (el.id !== panelId) el.classList.remove('open'); });
+    document.getElementById('overlayScrim').classList.add('open');
+    document.getElementById(panelId).classList.add('open');
+  }
+  window.closeSidePanel = function(){
+    document.getElementById('overlayScrim').classList.remove('open');
+    document.querySelectorAll('.side-panel').forEach(function(p){ p.classList.remove('open'); });
+  };
+
+  // ================= SEARCH =================
+  function setupSearch(){
+    var input = document.getElementById('searchInput');
+    var results = document.getElementById('searchResults');
+    input.addEventListener('input', function(){
+      var q = input.value.trim().toLowerCase();
+      if (!q){ results.classList.remove('open'); results.innerHTML=''; return; }
+      var matches = persons.filter(function(p){ return p.name.toLowerCase().indexOf(q) !== -1; }).slice(0, 8);
+      if (matches.length === 0){
+        results.innerHTML = '<div class="search-result-item" style="cursor:default; color:var(--ink-soft); font-weight:600;">Sonuç bulunamadı</div>';
+      } else {
+        results.innerHTML = matches.map(function(p){
+          var accent = colorFor(p.id);
+          var avatarHtml = p.photo
+            ? '<img class="mini-avatar" src="'+p.photo+'">'
+            : '<span class="mini-avatar" style="background:'+accent+'; color:#fff; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:800;">'+initial(p.name)+'</span>';
+          return '<div class="search-result-item" data-id="'+p.id+'">'+avatarHtml+' '+escapeHtml(p.name)+'</div>';
+        }).join('');
+      }
+      results.classList.add('open');
+    });
+    results.addEventListener('click', function(e){
+      var item = e.target.closest('.search-result-item');
+      if (!item || !item.dataset.id) return;
+      focusOnPerson(item.dataset.id);
+      results.classList.remove('open');
+      input.value = '';
+    });
+    document.addEventListener('click', function(e){
+      if (!e.target.closest('.search-wrap')) results.classList.remove('open');
+    });
+  }
+
+  // ================= JSON BACKUP / RESTORE =================
+  window.exportJSON = function(){
+    var data = { persons: persons, exportedAt: new Date().toISOString(), app: 'baydogan-soyagaci', version: 1 };
+    var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'baydogan_soyagaci_yedek_' + new Date().toISOString().slice(0,10) + '.json';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    showToast('💾 Yedek indirildi.');
+  };
+  document.getElementById('jsonImportInput').addEventListener('change', function(e){
+    var file = e.target.files && e.target.files[0];
+    if (!file) return;
+    if (!isAdmin){ e.target.value = ''; openAuthModal(null); showToast('🔒 Yedek geri yüklemek için yönetici girişi yapmalısınız.'); return; }
+    var reader = new FileReader();
+    reader.onload = function(ev){
+      try{
+        var data = JSON.parse(ev.target.result);
+        if (!Array.isArray(data.persons)) throw new Error('Geçersiz dosya biçimi');
+        if (!confirm('Mevcut soyağacının üzerine bu yedek yüklenecek. Devam edilsin mi?')) return;
+        persons = data.persons;
+        rebuildIndex();
+        // ═══ YENİ ═══ Yeni bir yedek yüklenince açık/kapalı dal durumu da sıfırlanır, kök kişi
+        // yeniden varsayılan (çocukları açık) halde başlar. /
+        // ═══ NEW ═══ Loading a new backup also resets the expand/collapse state, so the root person
+        // starts fresh with the default (children open) view.
+        expandedUp = {}; expandedDown = {}; _rootDefaultsInitialized = false;
+        save();
+        render();
+        showToast('✅ Yedek başarıyla geri yüklendi.');
+      } catch(err){
+        alert('Dosya okunamadı: geçerli bir soyağacı yedek dosyası (.json) seçtiğinizden emin olun.');
+      }
+      e.target.value = '';
+    };
+    reader.readAsText(file);
+  });
+
+  // ================= INIT =================
+  function init(){
+    setupPanZoom();
+    setupSearch();
+    if (!fbReady) lockTree();
+    window.addEventListener('resize', function(){ /* keep current pan/zoom on resize */ });
+  }
+  document.addEventListener('DOMContentLoaded', init);
+})();
+</script>
+</body>
+</html>
