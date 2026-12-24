@@ -766,7 +766,8 @@
   function lockTree(){
     // Yetkisiz kişide bu tarayıcıda kalmış eski soyağacı kopyası da silinir
     try { localStorage.removeItem('baydogan_soyagaci_v1'); localStorage.removeItem('baydogan_icerik'); } catch(e){}
-    setGate('denied');
+    // Girişsiz ziyaretçi tek giriş ekranına gider
+    location.replace('index.html');
   }
   try {
     firebase.initializeApp(firebaseConfig);
