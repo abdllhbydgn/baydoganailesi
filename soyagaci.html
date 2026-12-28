@@ -449,6 +449,15 @@
   @keyframes tgIn{ from{ opacity:0; transform:translateY(18px) scale(.98); } to{ opacity:1; transform:none; } }
   @keyframes tgPulse{ 0%,100%{ box-shadow:0 0 0 0 rgba(217,194,154,.35); } 50%{ box-shadow:0 0 0 14px rgba(217,194,154,0); } }
   @keyframes tgSpin{ to{ transform:rotate(360deg); } }
+  /* ── Telefon düzeltmeleri ── */
+  #viewport{ touch-action:none; }
+  @media (max-width:760px){
+    .gen-legend{ display:none; }
+    .side-legend{ top:auto; bottom:8px; left:8px; right:66px; flex-direction:row; flex-wrap:wrap; gap:3px 10px; padding:7px 10px; }
+    .side-legend-item{ font-size:10.5px; gap:5px; }
+    .side-legend-item i{ width:9px; height:9px; }
+    .zoom-controls{ bottom:8px; inset-inline-end:8px; }
+  }
 </style>
 </head>
 <body>
@@ -1828,7 +1837,16 @@
     zoom = Math.min(1, rect.width / (cw + 100), (rect.height - topbarH - 30) / (ch + 20));
     if (!isFinite(zoom) || zoom <= 0) zoom = 1;
     zoom = Math.max(0.3, zoom);
+    var dar = rect.width <= 760;
+    if (dar) zoom = Math.max(0.55, zoom);   // telefonda kartlar okunabilsin
     pan.x = (rect.width - cw * zoom) / 2;
+    var kok = byId[ROOT_ID] && positions[ROOT_ID];
+    if (dar && kok){                         // telefonda kök kişi ortada açılır
+      pan.x = rect.width / 2 - (kok.x + CARD_W / 2) * zoom;
+      pan.y = rect.height / 2 - (kok.y + CARD_H / 2) * zoom;
+      updateTransform();
+      return;
+    }
     if (ch * zoom <= rect.height - topbarH - 30){
       pan.y = topbarH + (rect.height - topbarH - ch * zoom) / 2;
       updateTransform();

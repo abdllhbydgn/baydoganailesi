@@ -536,6 +536,23 @@
   .footer-brand .arma img.arma-img{ height:64px; width:auto; }
   .footer-brand .arma b{ font-size:30px; }
   .footer-brand .arma i{ font-size:11px; margin-top:6px; }
+  /* ── Telefon ve dokunmatik düzeltmeleri ── */
+  @media (hover:none){
+    .photo-grid .frame .remove, .family-card .slot-delete.hero-delete, .member-photo .slot-delete.avatar-delete{ opacity:.85; }
+  }
+  @media (max-width:700px){
+    .family-card:not(.empty) .family-card-content{ display:none; }
+    .hero-eyebrow{ gap:10px; }
+    .hero-eyebrow .rule{ display:none; }
+    .hero-eyebrow .eyebrow{ letter-spacing:.1em; font-size:11.5px; }
+    .footer-col a{ display:inline-block; padding:5px 0; }
+    #authRemember{ width:18px; height:18px; }
+  }
+  .nav-burger span{ transition:transform .25s ease, opacity .2s ease; }
+  .nav-burger.open span{ background:var(--ivory); }
+  .nav-burger.open span:nth-child(1){ transform:translateY(6.5px) rotate(45deg); }
+  .nav-burger.open span:nth-child(2){ opacity:0; }
+  .nav-burger.open span:nth-child(3){ transform:translateY(-6.5px) rotate(-45deg); }
 </style>
 </head>
 <body>
@@ -939,7 +956,7 @@
       '</div>' +
       '<label class="dropzone" style="--accent:' + m.color + '; --accent-tint:' + m.tint + '" tabindex="0" data-dropzone="' + m.id + '">' +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 16V4M12 4l-4 4M12 4l4 4"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>' +
-        '<p>Fotoğrafları buraya sürükleyin ya da tıklayın</p>' +
+        (window.matchMedia('(hover:none)').matches ? '<p>Fotoğraf eklemek için dokunun</p>' : '<p>Fotoğrafları buraya sürükleyin ya da tıklayın</p>') +
         '<span>Toplu seçim desteklenir · JPG, PNG</span>' +
         '<input type="file" accept="image/*" multiple data-member="' + m.id + '" class="album-upload-input">' +
       '</label>' +
@@ -1559,7 +1576,23 @@
   });
   var burger = document.getElementById('navBurger');
   var navLinks = document.getElementById('navLinks');
-  burger.addEventListener('click', function(){ navLinks.classList.toggle('open'); });
+  burger.addEventListener('click', function(){ burger.classList.toggle('open', navLinks.classList.toggle('open')); });
+  // Menü dışına dokununca ya da bir seçenek seçince kapanır
+  document.addEventListener('click', function(e){
+    if (!navLinks.classList.contains('open') || burger.contains(e.target)) return;
+    if (navLinks.contains(e.target) && !e.target.closest('a, button')) return;
+    navLinks.classList.remove('open'); burger.classList.remove('open');
+  });
+  // Büyük fotoğrafta parmakla kaydırarak geçiş
+  (function(){
+    var kutu = document.getElementById('lightboxScrim'), x0 = null, y0 = 0;
+    kutu.addEventListener('touchstart', function(e){ x0 = e.touches.length === 1 ? e.touches[0].clientX : null; if (x0 !== null) y0 = e.touches[0].clientY; }, { passive:true });
+    kutu.addEventListener('touchend', function(e){
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5 && document.getElementById('lightboxPrev').style.display !== 'none') window.lightboxStep(dx < 0 ? 1 : -1);
+    }, { passive:true });
+  })();
   navLinks.querySelectorAll('a').forEach(function(a){
     a.addEventListener('click', function(){ navLinks.classList.remove('open'); });
   });
